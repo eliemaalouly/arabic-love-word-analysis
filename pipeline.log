@@ -1,0 +1,1558 @@
+2025-09-04 19:11:35,045 - INFO - Starting up...
+2025-09-04 19:11:35,047 - INFO - Starting to look for love...
+2025-09-04 19:11:36,041 - INFO - NumExpr defaulting to 8 threads.
+2025-09-04 19:12:02,321 - INFO - Checking if Arabic poetry dataset exists...
+2025-09-04 19:12:03,976 - INFO - Arabic poetry dataset exists: C:\Users\eliem\Documents\data_science_projects\arabic-love-word-analysis\data\datasets\AraPoems_Dataset.csv
+2025-09-04 19:12:03,976 - INFO - Loading Arabic poetry dataset...
+2025-09-04 19:12:16,404 - INFO - Beginning the extraction of love words from the dataset.
+2025-09-04 19:12:16,408 - INFO - 0 words found. Now processing verse number 0 out of 2090907
+2025-09-04 19:12:16,491 - INFO - 0% complete
+2025-09-04 19:12:16,491 - INFO - 0 words found. Now processing verse number 1 out of 2090907
+2025-09-04 19:12:16,519 - INFO - 0% complete
+2025-09-04 19:12:16,519 - INFO - 0 words found. Now processing verse number 2 out of 2090907
+2025-09-04 19:12:16,536 - INFO - 0% complete
+2025-09-04 19:12:16,536 - INFO - 0 words found. Now processing verse number 3 out of 2090907
+2025-09-04 19:12:16,552 - INFO - 0% complete
+2025-09-04 19:12:16,552 - INFO - 0 words found. Now processing verse number 4 out of 2090907
+2025-09-04 19:12:16,569 - INFO - 0% complete
+2025-09-04 19:12:16,569 - INFO - 0 words found. Now processing verse number 5 out of 2090907
+2025-09-04 19:12:16,586 - INFO - 0% complete
+2025-09-04 19:12:16,586 - INFO - 0 words found. Now processing verse number 6 out of 2090907
+2025-09-04 19:12:16,612 - INFO - 0% complete
+2025-09-04 19:12:16,612 - INFO - 0 words found. Now processing verse number 7 out of 2090907
+2025-09-04 19:12:16,635 - INFO - 0% complete
+2025-09-04 19:12:16,635 - INFO - 0 words found. Now processing verse number 8 out of 2090907
+2025-09-04 19:12:16,652 - INFO - 0% complete
+2025-09-04 19:12:16,652 - INFO - 0 words found. Now processing verse number 9 out of 2090907
+2025-09-04 19:12:16,686 - INFO - 0% complete
+2025-09-04 19:12:16,686 - INFO - 0 words found. Now processing verse number 10 out of 2090907
+2025-09-04 19:12:16,712 - INFO - 0% complete
+2025-09-04 19:12:16,712 - INFO - 0 words found. Now processing verse number 11 out of 2090907
+2025-09-04 19:12:16,736 - INFO - 0% complete
+2025-09-04 19:12:16,736 - INFO - 0 words found. Now processing verse number 12 out of 2090907
+2025-09-04 19:12:16,753 - INFO - 0% complete
+2025-09-04 19:12:16,753 - INFO - 0 words found. Now processing verse number 13 out of 2090907
+2025-09-04 19:12:16,763 - INFO - 0% complete
+2025-09-04 19:12:16,763 - INFO - 0 words found. Now processing verse number 14 out of 2090907
+2025-09-04 19:12:16,795 - INFO - 0% complete
+2025-09-04 19:12:16,795 - INFO - 0 words found. Now processing verse number 15 out of 2090907
+2025-09-04 19:12:16,804 - INFO - 0% complete
+2025-09-04 19:12:16,804 - INFO - 0 words found. Now processing verse number 16 out of 2090907
+2025-09-04 19:12:16,837 - INFO - 0% complete
+2025-09-04 19:12:16,837 - INFO - 0 words found. Now processing verse number 17 out of 2090907
+2025-09-04 19:12:16,849 - INFO - 0% complete
+2025-09-04 19:12:16,849 - INFO - 0 words found. Now processing verse number 18 out of 2090907
+2025-09-04 19:12:16,872 - INFO - 0% complete
+2025-09-04 19:12:16,872 - INFO - 0 words found. Now processing verse number 19 out of 2090907
+2025-09-04 19:12:16,900 - INFO - 0% complete
+2025-09-04 19:12:16,900 - INFO - 0 words found. Now processing verse number 20 out of 2090907
+2025-09-04 19:12:16,911 - INFO - 0% complete
+2025-09-04 19:12:16,911 - INFO - 0 words found. Now processing verse number 21 out of 2090907
+2025-09-04 19:12:16,936 - INFO - 0% complete
+2025-09-04 19:12:16,936 - INFO - 0 words found. Now processing verse number 22 out of 2090907
+2025-09-04 19:12:16,957 - INFO - 0% complete
+2025-09-04 19:12:16,957 - INFO - 0 words found. Now processing verse number 23 out of 2090907
+2025-09-04 19:12:16,991 - INFO - 0% complete
+2025-09-04 19:12:16,991 - INFO - 0 words found. Now processing verse number 24 out of 2090907
+2025-09-04 19:12:17,012 - INFO - 0% complete
+2025-09-04 19:12:17,018 - INFO - 0 words found. Now processing verse number 25 out of 2090907
+2025-09-04 19:12:17,027 - INFO - 0% complete
+2025-09-04 19:12:17,027 - INFO - 0 words found. Now processing verse number 26 out of 2090907
+2025-09-04 19:12:17,043 - INFO - 0% complete
+2025-09-04 19:12:17,043 - INFO - 0 words found. Now processing verse number 27 out of 2090907
+2025-09-04 19:12:17,060 - INFO - 0% complete
+2025-09-04 19:12:17,060 - INFO - 0 words found. Now processing verse number 28 out of 2090907
+2025-09-04 19:12:17,076 - INFO - 0% complete
+2025-09-04 19:12:17,076 - INFO - 0 words found. Now processing verse number 29 out of 2090907
+2025-09-04 19:12:17,093 - INFO - 0% complete
+2025-09-04 19:12:17,093 - INFO - 0 words found. Now processing verse number 30 out of 2090907
+2025-09-04 19:12:17,109 - INFO - 0% complete
+2025-09-04 19:12:17,109 - INFO - 0 words found. Now processing verse number 31 out of 2090907
+2025-09-04 19:12:17,121 - INFO - 0% complete
+2025-09-04 19:12:17,121 - INFO - 0 words found. Now processing verse number 32 out of 2090907
+2025-09-04 19:12:17,134 - INFO - 0% complete
+2025-09-04 19:12:17,134 - INFO - 0 words found. Now processing verse number 33 out of 2090907
+2025-09-04 19:12:17,151 - INFO - 0% complete
+2025-09-04 19:12:17,151 - INFO - 0 words found. Now processing verse number 34 out of 2090907
+2025-09-04 19:12:17,168 - INFO - 0% complete
+2025-09-04 19:12:17,168 - INFO - 0 words found. Now processing verse number 35 out of 2090907
+2025-09-04 19:12:17,176 - INFO - 0% complete
+2025-09-04 19:12:17,176 - INFO - 0 words found. Now processing verse number 36 out of 2090907
+2025-09-04 19:12:17,193 - INFO - 0% complete
+2025-09-04 19:12:17,193 - INFO - 0 words found. Now processing verse number 37 out of 2090907
+2025-09-04 19:12:17,202 - INFO - 0% complete
+2025-09-04 19:12:17,202 - INFO - 0 words found. Now processing verse number 38 out of 2090907
+2025-09-04 19:12:17,212 - INFO - 0% complete
+2025-09-04 19:12:17,212 - INFO - 0 words found. Now processing verse number 39 out of 2090907
+2025-09-04 19:12:17,226 - INFO - 0% complete
+2025-09-04 19:12:17,226 - INFO - 0 words found. Now processing verse number 40 out of 2090907
+2025-09-04 19:12:17,242 - INFO - 0% complete
+2025-09-04 19:12:17,242 - INFO - 0 words found. Now processing verse number 41 out of 2090907
+2025-09-04 19:12:17,268 - INFO - 0% complete
+2025-09-04 19:12:17,268 - INFO - 0 words found. Now processing verse number 42 out of 2090907
+2025-09-04 19:12:17,283 - INFO - 0% complete
+2025-09-04 19:12:17,283 - INFO - 0 words found. Now processing verse number 43 out of 2090907
+2025-09-04 19:12:17,300 - INFO - 0% complete
+2025-09-04 19:12:17,300 - INFO - 0 words found. Now processing verse number 44 out of 2090907
+2025-09-04 19:12:17,316 - INFO - 0% complete
+2025-09-04 19:12:17,316 - INFO - 0 words found. Now processing verse number 45 out of 2090907
+2025-09-04 19:12:17,333 - INFO - 0% complete
+2025-09-04 19:12:17,333 - INFO - 0 words found. Now processing verse number 46 out of 2090907
+2025-09-04 19:12:17,340 - INFO - 0% complete
+2025-09-04 19:12:17,340 - INFO - 0 words found. Now processing verse number 47 out of 2090907
+2025-09-04 19:12:17,349 - INFO - 0% complete
+2025-09-04 19:12:17,349 - INFO - 0 words found. Now processing verse number 48 out of 2090907
+2025-09-04 19:12:17,374 - INFO - 0% complete
+2025-09-04 19:12:17,374 - INFO - 0 words found. Now processing verse number 49 out of 2090907
+2025-09-04 19:12:17,390 - INFO - 0% complete
+2025-09-04 19:12:17,390 - INFO - 0 words found. Now processing verse number 50 out of 2090907
+2025-09-04 19:12:17,414 - INFO - 0% complete
+2025-09-04 19:12:17,414 - INFO - 0 words found. Now processing verse number 51 out of 2090907
+2025-09-04 19:12:17,431 - INFO - 0% complete
+2025-09-04 19:12:17,431 - INFO - 0 words found. Now processing verse number 52 out of 2090907
+2025-09-04 19:12:20,509 - INFO - 0% complete
+2025-09-04 19:12:20,509 - INFO - 1 words found. Now processing verse number 53 out of 2090907
+2025-09-04 19:12:20,541 - INFO - 0% complete
+2025-09-04 19:12:20,541 - INFO - 1 words found. Now processing verse number 54 out of 2090907
+2025-09-04 19:12:20,557 - INFO - 0% complete
+2025-09-04 19:12:20,557 - INFO - 1 words found. Now processing verse number 55 out of 2090907
+2025-09-04 19:12:20,585 - INFO - 0% complete
+2025-09-04 19:12:20,585 - INFO - 1 words found. Now processing verse number 56 out of 2090907
+2025-09-04 19:12:20,603 - INFO - 0% complete
+2025-09-04 19:12:20,603 - INFO - 1 words found. Now processing verse number 57 out of 2090907
+2025-09-04 19:12:20,623 - INFO - 0% complete
+2025-09-04 19:12:20,623 - INFO - 1 words found. Now processing verse number 58 out of 2090907
+2025-09-04 19:12:20,639 - INFO - 0% complete
+2025-09-04 19:12:20,639 - INFO - 1 words found. Now processing verse number 59 out of 2090907
+2025-09-04 19:12:20,664 - INFO - 0% complete
+2025-09-04 19:12:20,664 - INFO - 1 words found. Now processing verse number 60 out of 2090907
+2025-09-04 19:12:20,682 - INFO - 0% complete
+2025-09-04 19:12:20,682 - INFO - 1 words found. Now processing verse number 61 out of 2090907
+2025-09-04 19:12:20,702 - INFO - 0% complete
+2025-09-04 19:12:20,705 - INFO - 1 words found. Now processing verse number 62 out of 2090907
+2025-09-04 19:12:20,720 - INFO - 0% complete
+2025-09-04 19:12:20,720 - INFO - 1 words found. Now processing verse number 63 out of 2090907
+2025-09-04 19:12:20,730 - INFO - 0% complete
+2025-09-04 19:12:20,730 - INFO - 1 words found. Now processing verse number 64 out of 2090907
+2025-09-04 19:12:20,746 - INFO - 0% complete
+2025-09-04 19:12:20,746 - INFO - 1 words found. Now processing verse number 65 out of 2090907
+2025-09-04 19:12:20,762 - INFO - 0% complete
+2025-09-04 19:12:20,762 - INFO - 1 words found. Now processing verse number 66 out of 2090907
+2025-09-04 19:12:20,786 - INFO - 0% complete
+2025-09-04 19:12:20,786 - INFO - 1 words found. Now processing verse number 67 out of 2090907
+2025-09-04 19:12:20,808 - INFO - 0% complete
+2025-09-04 19:12:20,808 - INFO - 1 words found. Now processing verse number 68 out of 2090907
+2025-09-04 19:12:20,814 - INFO - 0% complete
+2025-09-04 19:12:20,814 - INFO - 1 words found. Now processing verse number 69 out of 2090907
+2025-09-04 19:12:20,829 - INFO - 0% complete
+2025-09-04 19:12:20,829 - INFO - 1 words found. Now processing verse number 70 out of 2090907
+2025-09-04 19:12:20,836 - INFO - 0% complete
+2025-09-04 19:12:20,836 - INFO - 1 words found. Now processing verse number 71 out of 2090907
+2025-09-04 19:12:20,853 - INFO - 0% complete
+2025-09-04 19:12:20,853 - INFO - 1 words found. Now processing verse number 72 out of 2090907
+2025-09-04 19:12:20,861 - INFO - 0% complete
+2025-09-04 19:12:20,861 - INFO - 1 words found. Now processing verse number 73 out of 2090907
+2025-09-04 19:12:20,877 - INFO - 0% complete
+2025-09-04 19:12:20,877 - INFO - 1 words found. Now processing verse number 74 out of 2090907
+2025-09-04 19:12:20,891 - INFO - 0% complete
+2025-09-04 19:12:20,891 - INFO - 1 words found. Now processing verse number 75 out of 2090907
+2025-09-04 19:12:20,902 - INFO - 0% complete
+2025-09-04 19:12:20,902 - INFO - 1 words found. Now processing verse number 76 out of 2090907
+2025-09-04 19:12:20,911 - INFO - 0% complete
+2025-09-04 19:12:20,911 - INFO - 1 words found. Now processing verse number 77 out of 2090907
+2025-09-04 19:12:20,926 - INFO - 0% complete
+2025-09-04 19:12:20,926 - INFO - 1 words found. Now processing verse number 78 out of 2090907
+2025-09-04 19:12:20,935 - INFO - 0% complete
+2025-09-04 19:12:20,935 - INFO - 1 words found. Now processing verse number 79 out of 2090907
+2025-09-04 19:12:20,953 - INFO - 0% complete
+2025-09-04 19:12:20,953 - INFO - 1 words found. Now processing verse number 80 out of 2090907
+2025-09-04 19:12:20,968 - INFO - 0% complete
+2025-09-04 19:12:20,968 - INFO - 1 words found. Now processing verse number 81 out of 2090907
+2025-09-04 19:12:20,979 - INFO - 0% complete
+2025-09-04 19:12:20,979 - INFO - 1 words found. Now processing verse number 82 out of 2090907
+2025-09-04 19:12:20,993 - INFO - 0% complete
+2025-09-04 19:12:20,993 - INFO - 1 words found. Now processing verse number 83 out of 2090907
+2025-09-04 19:12:21,010 - INFO - 0% complete
+2025-09-04 19:12:21,010 - INFO - 1 words found. Now processing verse number 84 out of 2090907
+2025-09-04 19:12:21,018 - INFO - 0% complete
+2025-09-04 19:12:21,018 - INFO - 1 words found. Now processing verse number 85 out of 2090907
+2025-09-04 19:12:21,043 - INFO - 0% complete
+2025-09-04 19:12:21,043 - INFO - 1 words found. Now processing verse number 86 out of 2090907
+2025-09-04 19:12:21,059 - INFO - 0% complete
+2025-09-04 19:12:21,059 - INFO - 1 words found. Now processing verse number 87 out of 2090907
+2025-09-04 19:12:21,067 - INFO - 0% complete
+2025-09-04 19:12:21,067 - INFO - 1 words found. Now processing verse number 88 out of 2090907
+2025-09-04 19:12:21,083 - INFO - 0% complete
+2025-09-04 19:12:21,083 - INFO - 1 words found. Now processing verse number 89 out of 2090907
+2025-09-04 19:12:21,095 - INFO - 0% complete
+2025-09-04 19:12:21,095 - INFO - 1 words found. Now processing verse number 90 out of 2090907
+2025-09-04 19:12:21,111 - INFO - 0% complete
+2025-09-04 19:12:21,111 - INFO - 1 words found. Now processing verse number 91 out of 2090907
+2025-09-04 19:12:21,128 - INFO - 0% complete
+2025-09-04 19:12:21,128 - INFO - 1 words found. Now processing verse number 92 out of 2090907
+2025-09-04 19:12:21,152 - INFO - 0% complete
+2025-09-04 19:12:21,152 - INFO - 1 words found. Now processing verse number 93 out of 2090907
+2025-09-04 19:12:21,160 - INFO - 0% complete
+2025-09-04 19:12:21,160 - INFO - 1 words found. Now processing verse number 94 out of 2090907
+2025-09-04 19:12:21,185 - INFO - 0% complete
+2025-09-04 19:12:21,185 - INFO - 1 words found. Now processing verse number 95 out of 2090907
+2025-09-04 19:12:21,203 - INFO - 0% complete
+2025-09-04 19:12:21,203 - INFO - 1 words found. Now processing verse number 96 out of 2090907
+2025-09-04 19:12:21,220 - INFO - 0% complete
+2025-09-04 19:12:21,220 - INFO - 1 words found. Now processing verse number 97 out of 2090907
+2025-09-04 19:12:21,236 - INFO - 0% complete
+2025-09-04 19:12:21,236 - INFO - 1 words found. Now processing verse number 98 out of 2090907
+2025-09-04 19:12:21,252 - INFO - 0% complete
+2025-09-04 19:12:21,252 - INFO - 1 words found. Now processing verse number 99 out of 2090907
+2025-09-04 19:12:21,366 - INFO - 0% complete
+2025-09-04 19:12:21,382 - INFO - 2 words found. Now processing verse number 100 out of 2090907
+2025-09-04 19:12:21,395 - INFO - 0% complete
+2025-09-04 19:12:21,395 - INFO - 2 words found. Now processing verse number 101 out of 2090907
+2025-09-04 19:12:21,411 - INFO - 0% complete
+2025-09-04 19:12:21,413 - INFO - 2 words found. Now processing verse number 102 out of 2090907
+2025-09-04 19:12:21,423 - INFO - 0% complete
+2025-09-04 19:12:21,423 - INFO - 2 words found. Now processing verse number 103 out of 2090907
+2025-09-04 19:12:21,440 - INFO - 0% complete
+2025-09-04 19:12:21,440 - INFO - 2 words found. Now processing verse number 104 out of 2090907
+2025-09-04 19:12:21,460 - INFO - 0% complete
+2025-09-04 19:12:21,460 - INFO - 2 words found. Now processing verse number 105 out of 2090907
+2025-09-04 19:12:21,480 - INFO - 0% complete
+2025-09-04 19:12:21,480 - INFO - 2 words found. Now processing verse number 106 out of 2090907
+2025-09-04 19:12:21,507 - INFO - 0% complete
+2025-09-04 19:12:21,507 - INFO - 2 words found. Now processing verse number 107 out of 2090907
+2025-09-04 19:12:21,525 - INFO - 0% complete
+2025-09-04 19:12:21,525 - INFO - 2 words found. Now processing verse number 108 out of 2090907
+2025-09-04 19:12:21,541 - INFO - 0% complete
+2025-09-04 19:12:21,541 - INFO - 2 words found. Now processing verse number 109 out of 2090907
+2025-09-04 19:12:21,547 - INFO - 0% complete
+2025-09-04 19:12:21,547 - INFO - 2 words found. Now processing verse number 110 out of 2090907
+2025-09-04 19:12:21,564 - INFO - 0% complete
+2025-09-04 19:12:21,564 - INFO - 2 words found. Now processing verse number 111 out of 2090907
+2025-09-04 19:12:21,577 - INFO - 0% complete
+2025-09-04 19:12:21,577 - INFO - 2 words found. Now processing verse number 112 out of 2090907
+2025-09-04 19:12:21,588 - INFO - 0% complete
+2025-09-04 19:12:21,588 - INFO - 2 words found. Now processing verse number 113 out of 2090907
+2025-09-04 19:12:21,597 - INFO - 0% complete
+2025-09-04 19:12:21,597 - INFO - 2 words found. Now processing verse number 114 out of 2090907
+2025-09-04 19:12:21,608 - INFO - 0% complete
+2025-09-04 19:12:21,608 - INFO - 2 words found. Now processing verse number 115 out of 2090907
+2025-09-04 19:12:21,621 - INFO - 0% complete
+2025-09-04 19:12:21,621 - INFO - 2 words found. Now processing verse number 116 out of 2090907
+2025-09-04 19:12:21,626 - INFO - 0% complete
+2025-09-04 19:12:21,630 - INFO - 2 words found. Now processing verse number 117 out of 2090907
+2025-09-04 19:12:21,642 - INFO - 0% complete
+2025-09-04 19:12:21,644 - INFO - 2 words found. Now processing verse number 118 out of 2090907
+2025-09-04 19:12:21,656 - INFO - 0% complete
+2025-09-04 19:12:21,656 - INFO - 2 words found. Now processing verse number 119 out of 2090907
+2025-09-04 19:12:21,663 - INFO - 0% complete
+2025-09-04 19:12:21,663 - INFO - 2 words found. Now processing verse number 120 out of 2090907
+2025-09-04 19:12:21,695 - INFO - 0% complete
+2025-09-04 19:12:21,695 - INFO - 2 words found. Now processing verse number 121 out of 2090907
+2025-09-04 19:12:21,711 - INFO - 0% complete
+2025-09-04 19:12:21,711 - INFO - 2 words found. Now processing verse number 122 out of 2090907
+2025-09-04 19:12:21,728 - INFO - 0% complete
+2025-09-04 19:12:21,728 - INFO - 2 words found. Now processing verse number 123 out of 2090907
+2025-09-04 19:12:21,744 - INFO - 0% complete
+2025-09-04 19:12:21,744 - INFO - 2 words found. Now processing verse number 124 out of 2090907
+2025-09-04 19:12:21,761 - INFO - 0% complete
+2025-09-04 19:12:21,761 - INFO - 2 words found. Now processing verse number 125 out of 2090907
+2025-09-04 19:12:21,777 - INFO - 0% complete
+2025-09-04 19:12:21,777 - INFO - 2 words found. Now processing verse number 126 out of 2090907
+2025-09-04 19:12:21,792 - INFO - 0% complete
+2025-09-04 19:12:21,792 - INFO - 2 words found. Now processing verse number 127 out of 2090907
+2025-09-04 19:12:21,806 - INFO - 0% complete
+2025-09-04 19:12:21,806 - INFO - 2 words found. Now processing verse number 128 out of 2090907
+2025-09-04 19:12:21,822 - INFO - 0% complete
+2025-09-04 19:12:21,822 - INFO - 2 words found. Now processing verse number 129 out of 2090907
+2025-09-04 19:12:21,837 - INFO - 0% complete
+2025-09-04 19:12:21,837 - INFO - 2 words found. Now processing verse number 130 out of 2090907
+2025-09-04 19:12:21,843 - INFO - 0% complete
+2025-09-04 19:12:21,843 - INFO - 2 words found. Now processing verse number 131 out of 2090907
+2025-09-04 19:12:21,860 - INFO - 0% complete
+2025-09-04 19:12:21,860 - INFO - 2 words found. Now processing verse number 132 out of 2090907
+2025-09-04 19:12:21,868 - INFO - 0% complete
+2025-09-04 19:12:21,868 - INFO - 2 words found. Now processing verse number 133 out of 2090907
+2025-09-04 19:12:21,879 - INFO - 0% complete
+2025-09-04 19:12:21,879 - INFO - 2 words found. Now processing verse number 134 out of 2090907
+2025-09-04 19:12:21,901 - INFO - 0% complete
+2025-09-04 19:12:21,901 - INFO - 2 words found. Now processing verse number 135 out of 2090907
+2025-09-04 19:12:21,920 - INFO - 0% complete
+2025-09-04 19:12:21,920 - INFO - 2 words found. Now processing verse number 136 out of 2090907
+2025-09-04 19:12:21,934 - INFO - 0% complete
+2025-09-04 19:12:21,934 - INFO - 2 words found. Now processing verse number 137 out of 2090907
+2025-09-04 19:12:21,951 - INFO - 0% complete
+2025-09-04 19:12:21,951 - INFO - 2 words found. Now processing verse number 138 out of 2090907
+2025-09-04 19:12:21,959 - INFO - 0% complete
+2025-09-04 19:12:21,968 - INFO - 2 words found. Now processing verse number 139 out of 2090907
+2025-09-04 19:12:21,976 - INFO - 0% complete
+2025-09-04 19:12:21,976 - INFO - 2 words found. Now processing verse number 140 out of 2090907
+2025-09-04 19:12:21,993 - INFO - 0% complete
+2025-09-04 19:12:21,993 - INFO - 2 words found. Now processing verse number 141 out of 2090907
+2025-09-04 19:12:22,009 - INFO - 0% complete
+2025-09-04 19:12:22,009 - INFO - 2 words found. Now processing verse number 142 out of 2090907
+2025-09-04 19:12:22,036 - INFO - 0% complete
+2025-09-04 19:12:22,036 - INFO - 2 words found. Now processing verse number 143 out of 2090907
+2025-09-04 19:12:22,050 - INFO - 0% complete
+2025-09-04 19:12:22,050 - INFO - 2 words found. Now processing verse number 144 out of 2090907
+2025-09-04 19:12:22,067 - INFO - 0% complete
+2025-09-04 19:12:22,067 - INFO - 2 words found. Now processing verse number 145 out of 2090907
+2025-09-04 19:12:22,083 - INFO - 0% complete
+2025-09-04 19:12:22,083 - INFO - 2 words found. Now processing verse number 146 out of 2090907
+2025-09-04 19:12:22,100 - INFO - 0% complete
+2025-09-04 19:12:22,100 - INFO - 2 words found. Now processing verse number 147 out of 2090907
+2025-09-04 19:12:22,118 - INFO - 0% complete
+2025-09-04 19:12:22,118 - INFO - 2 words found. Now processing verse number 148 out of 2090907
+2025-09-04 19:12:22,132 - INFO - 0% complete
+2025-09-04 19:12:22,132 - INFO - 2 words found. Now processing verse number 149 out of 2090907
+2025-09-04 19:12:22,149 - INFO - 0% complete
+2025-09-04 19:12:22,149 - INFO - 2 words found. Now processing verse number 150 out of 2090907
+2025-09-04 19:12:22,171 - INFO - 0% complete
+2025-09-04 19:12:22,171 - INFO - 2 words found. Now processing verse number 151 out of 2090907
+2025-09-04 19:12:22,190 - INFO - 0% complete
+2025-09-04 19:12:22,190 - INFO - 2 words found. Now processing verse number 152 out of 2090907
+2025-09-04 19:12:22,206 - INFO - 0% complete
+2025-09-04 19:12:22,206 - INFO - 2 words found. Now processing verse number 153 out of 2090907
+2025-09-04 19:12:22,215 - INFO - 0% complete
+2025-09-04 19:12:22,215 - INFO - 2 words found. Now processing verse number 154 out of 2090907
+2025-09-04 19:12:22,231 - INFO - 0% complete
+2025-09-04 19:12:22,231 - INFO - 2 words found. Now processing verse number 155 out of 2090907
+2025-09-04 19:12:22,239 - INFO - 0% complete
+2025-09-04 19:12:22,239 - INFO - 2 words found. Now processing verse number 156 out of 2090907
+2025-09-04 19:12:22,248 - INFO - 0% complete
+2025-09-04 19:12:22,248 - INFO - 2 words found. Now processing verse number 157 out of 2090907
+2025-09-04 19:12:22,264 - INFO - 0% complete
+2025-09-04 19:12:22,264 - INFO - 2 words found. Now processing verse number 158 out of 2090907
+2025-09-04 19:12:22,281 - INFO - 0% complete
+2025-09-04 19:12:22,281 - INFO - 2 words found. Now processing verse number 159 out of 2090907
+2025-09-04 19:12:22,293 - INFO - 0% complete
+2025-09-04 19:12:22,293 - INFO - 2 words found. Now processing verse number 160 out of 2090907
+2025-09-04 19:12:22,305 - INFO - 0% complete
+2025-09-04 19:12:22,305 - INFO - 2 words found. Now processing verse number 161 out of 2090907
+2025-09-04 19:12:22,314 - INFO - 0% complete
+2025-09-04 19:12:22,314 - INFO - 2 words found. Now processing verse number 162 out of 2090907
+2025-09-04 19:12:22,314 - INFO - 0% complete
+2025-09-04 19:12:22,314 - INFO - 2 words found. Now processing verse number 163 out of 2090907
+2025-09-04 19:12:22,327 - INFO - 0% complete
+2025-09-04 19:12:22,327 - INFO - 2 words found. Now processing verse number 164 out of 2090907
+2025-09-04 19:12:22,338 - INFO - 0% complete
+2025-09-04 19:12:22,338 - INFO - 2 words found. Now processing verse number 165 out of 2090907
+2025-09-04 19:12:22,347 - INFO - 0% complete
+2025-09-04 19:12:22,347 - INFO - 2 words found. Now processing verse number 166 out of 2090907
+2025-09-04 19:12:22,363 - INFO - 0% complete
+2025-09-04 19:12:22,363 - INFO - 2 words found. Now processing verse number 167 out of 2090907
+2025-09-04 19:12:22,372 - INFO - 0% complete
+2025-09-04 19:12:22,372 - INFO - 2 words found. Now processing verse number 168 out of 2090907
+2025-09-04 19:12:22,430 - INFO - 0% complete
+2025-09-04 19:12:22,430 - INFO - 3 words found. Now processing verse number 169 out of 2090907
+2025-09-04 19:12:22,453 - INFO - 0% complete
+2025-09-04 19:12:22,453 - INFO - 3 words found. Now processing verse number 170 out of 2090907
+2025-09-04 19:12:22,478 - INFO - 0% complete
+2025-09-04 19:12:22,478 - INFO - 3 words found. Now processing verse number 171 out of 2090907
+2025-09-04 19:12:22,502 - INFO - 0% complete
+2025-09-04 19:12:22,502 - INFO - 3 words found. Now processing verse number 172 out of 2090907
+2025-09-04 19:12:22,522 - INFO - 0% complete
+2025-09-04 19:12:22,522 - INFO - 3 words found. Now processing verse number 173 out of 2090907
+2025-09-04 19:12:22,538 - INFO - 0% complete
+2025-09-04 19:12:22,538 - INFO - 3 words found. Now processing verse number 174 out of 2090907
+2025-09-04 19:12:22,562 - INFO - 0% complete
+2025-09-04 19:12:22,562 - INFO - 3 words found. Now processing verse number 175 out of 2090907
+2025-09-04 19:12:22,629 - INFO - 0% complete
+2025-09-04 19:12:22,631 - INFO - 3 words found. Now processing verse number 176 out of 2090907
+2025-09-04 19:12:22,650 - INFO - 0% complete
+2025-09-04 19:12:22,650 - INFO - 3 words found. Now processing verse number 177 out of 2090907
+2025-09-04 19:12:22,674 - INFO - 0% complete
+2025-09-04 19:12:22,674 - INFO - 3 words found. Now processing verse number 178 out of 2090907
+2025-09-04 19:12:22,682 - INFO - 0% complete
+2025-09-04 19:12:22,682 - INFO - 3 words found. Now processing verse number 179 out of 2090907
+2025-09-04 19:12:22,699 - INFO - 0% complete
+2025-09-04 19:12:22,699 - INFO - 3 words found. Now processing verse number 180 out of 2090907
+2025-09-04 19:12:22,716 - INFO - 0% complete
+2025-09-04 19:12:22,716 - INFO - 3 words found. Now processing verse number 181 out of 2090907
+2025-09-04 19:12:22,732 - INFO - 0% complete
+2025-09-04 19:12:22,732 - INFO - 3 words found. Now processing verse number 182 out of 2090907
+2025-09-04 19:12:22,757 - INFO - 0% complete
+2025-09-04 19:12:22,757 - INFO - 3 words found. Now processing verse number 183 out of 2090907
+2025-09-04 19:12:22,773 - INFO - 0% complete
+2025-09-04 19:12:22,773 - INFO - 3 words found. Now processing verse number 184 out of 2090907
+2025-09-04 19:12:22,794 - INFO - 0% complete
+2025-09-04 19:12:22,794 - INFO - 3 words found. Now processing verse number 185 out of 2090907
+2025-09-04 19:12:22,807 - INFO - 0% complete
+2025-09-04 19:12:22,807 - INFO - 3 words found. Now processing verse number 186 out of 2090907
+2025-09-04 19:12:22,823 - INFO - 0% complete
+2025-09-04 19:12:22,823 - INFO - 3 words found. Now processing verse number 187 out of 2090907
+2025-09-04 19:12:22,848 - INFO - 0% complete
+2025-09-04 19:12:22,848 - INFO - 3 words found. Now processing verse number 188 out of 2090907
+2025-09-04 19:12:22,864 - INFO - 0% complete
+2025-09-04 19:12:22,864 - INFO - 3 words found. Now processing verse number 189 out of 2090907
+2025-09-04 19:12:22,881 - INFO - 0% complete
+2025-09-04 19:12:22,881 - INFO - 3 words found. Now processing verse number 190 out of 2090907
+2025-09-04 19:12:22,889 - INFO - 0% complete
+2025-09-04 19:12:22,889 - INFO - 3 words found. Now processing verse number 191 out of 2090907
+2025-09-04 19:12:22,905 - INFO - 0% complete
+2025-09-04 19:12:22,905 - INFO - 3 words found. Now processing verse number 192 out of 2090907
+2025-09-04 19:12:22,914 - INFO - 0% complete
+2025-09-04 19:12:22,914 - INFO - 3 words found. Now processing verse number 193 out of 2090907
+2025-09-04 19:12:22,930 - INFO - 0% complete
+2025-09-04 19:12:22,930 - INFO - 3 words found. Now processing verse number 194 out of 2090907
+2025-09-04 19:12:22,938 - INFO - 0% complete
+2025-09-04 19:12:22,938 - INFO - 3 words found. Now processing verse number 195 out of 2090907
+2025-09-04 19:12:22,946 - INFO - 0% complete
+2025-09-04 19:12:22,946 - INFO - 3 words found. Now processing verse number 196 out of 2090907
+2025-09-04 19:12:22,963 - INFO - 0% complete
+2025-09-04 19:12:22,963 - INFO - 3 words found. Now processing verse number 197 out of 2090907
+2025-09-04 19:12:22,971 - INFO - 0% complete
+2025-09-04 19:12:22,971 - INFO - 3 words found. Now processing verse number 198 out of 2090907
+2025-09-04 19:12:22,988 - INFO - 0% complete
+2025-09-04 19:12:22,988 - INFO - 3 words found. Now processing verse number 199 out of 2090907
+2025-09-04 19:12:23,004 - INFO - 0% complete
+2025-09-04 19:12:23,004 - INFO - 3 words found. Now processing verse number 200 out of 2090907
+2025-09-04 19:12:23,029 - INFO - 0% complete
+2025-09-04 19:12:23,029 - INFO - 3 words found. Now processing verse number 201 out of 2090907
+2025-09-04 19:12:23,045 - INFO - 0% complete
+2025-09-04 19:12:23,045 - INFO - 3 words found. Now processing verse number 202 out of 2090907
+2025-09-04 19:12:23,069 - INFO - 0% complete
+2025-09-04 19:12:23,069 - INFO - 3 words found. Now processing verse number 203 out of 2090907
+2025-09-04 19:12:23,092 - INFO - 0% complete
+2025-09-04 19:12:23,092 - INFO - 3 words found. Now processing verse number 204 out of 2090907
+2025-09-04 19:12:23,112 - INFO - 0% complete
+2025-09-04 19:12:23,112 - INFO - 3 words found. Now processing verse number 205 out of 2090907
+2025-09-04 19:12:23,144 - INFO - 0% complete
+2025-09-04 19:12:23,144 - INFO - 3 words found. Now processing verse number 206 out of 2090907
+2025-09-04 19:12:23,156 - INFO - 0% complete
+2025-09-04 19:12:23,156 - INFO - 3 words found. Now processing verse number 207 out of 2090907
+2025-09-04 19:12:23,168 - INFO - 0% complete
+2025-09-04 19:12:23,168 - INFO - 3 words found. Now processing verse number 208 out of 2090907
+2025-09-04 19:12:23,185 - INFO - 0% complete
+2025-09-04 19:12:23,193 - INFO - 3 words found. Now processing verse number 209 out of 2090907
+2025-09-04 19:12:23,209 - INFO - 0% complete
+2025-09-04 19:12:23,209 - INFO - 3 words found. Now processing verse number 210 out of 2090907
+2025-09-04 19:12:23,225 - INFO - 0% complete
+2025-09-04 19:12:23,225 - INFO - 3 words found. Now processing verse number 211 out of 2090907
+2025-09-04 19:12:23,239 - INFO - 0% complete
+2025-09-04 19:12:23,239 - INFO - 3 words found. Now processing verse number 212 out of 2090907
+2025-09-04 19:12:23,254 - INFO - 0% complete
+2025-09-04 19:12:23,254 - INFO - 3 words found. Now processing verse number 213 out of 2090907
+2025-09-04 19:12:23,279 - INFO - 0% complete
+2025-09-04 19:12:23,279 - INFO - 3 words found. Now processing verse number 214 out of 2090907
+2025-09-04 19:12:23,288 - INFO - 0% complete
+2025-09-04 19:12:23,288 - INFO - 3 words found. Now processing verse number 215 out of 2090907
+2025-09-04 19:12:23,304 - INFO - 0% complete
+2025-09-04 19:12:23,304 - INFO - 3 words found. Now processing verse number 216 out of 2090907
+2025-09-04 19:12:23,321 - INFO - 0% complete
+2025-09-04 19:12:23,321 - INFO - 3 words found. Now processing verse number 217 out of 2090907
+2025-09-04 19:12:23,337 - INFO - 0% complete
+2025-09-04 19:12:23,337 - INFO - 3 words found. Now processing verse number 218 out of 2090907
+2025-09-04 19:12:23,345 - INFO - 0% complete
+2025-09-04 19:12:23,345 - INFO - 3 words found. Now processing verse number 219 out of 2090907
+2025-09-04 19:12:23,362 - INFO - 0% complete
+2025-09-04 19:12:23,362 - INFO - 3 words found. Now processing verse number 220 out of 2090907
+2025-09-04 19:12:23,370 - INFO - 0% complete
+2025-09-04 19:12:23,370 - INFO - 3 words found. Now processing verse number 221 out of 2090907
+2025-09-04 19:12:23,387 - INFO - 0% complete
+2025-09-04 19:12:23,387 - INFO - 3 words found. Now processing verse number 222 out of 2090907
+2025-09-04 19:12:23,401 - INFO - 0% complete
+2025-09-04 19:12:23,401 - INFO - 3 words found. Now processing verse number 223 out of 2090907
+2025-09-04 19:12:23,412 - INFO - 0% complete
+2025-09-04 19:12:23,412 - INFO - 3 words found. Now processing verse number 224 out of 2090907
+2025-09-04 19:12:23,457 - INFO - 0% complete
+2025-09-04 19:12:23,457 - INFO - 3 words found. Now processing verse number 225 out of 2090907
+2025-09-04 19:12:23,474 - INFO - 0% complete
+2025-09-04 19:12:23,474 - INFO - 3 words found. Now processing verse number 226 out of 2090907
+2025-09-04 19:12:23,488 - INFO - 0% complete
+2025-09-04 19:12:23,488 - INFO - 3 words found. Now processing verse number 227 out of 2090907
+2025-09-04 19:12:23,496 - INFO - 0% complete
+2025-09-04 19:12:23,496 - INFO - 3 words found. Now processing verse number 228 out of 2090907
+2025-09-04 19:12:23,512 - INFO - 0% complete
+2025-09-04 19:12:23,512 - INFO - 3 words found. Now processing verse number 229 out of 2090907
+2025-09-04 19:12:23,521 - INFO - 0% complete
+2025-09-04 19:12:23,521 - INFO - 3 words found. Now processing verse number 230 out of 2090907
+2025-09-04 19:12:23,529 - INFO - 0% complete
+2025-09-04 19:12:23,529 - INFO - 3 words found. Now processing verse number 231 out of 2090907
+2025-09-04 19:12:23,593 - INFO - 0% complete
+2025-09-04 19:12:23,593 - INFO - 4 words found. Now processing verse number 232 out of 2090907
+2025-09-04 19:12:23,655 - INFO - 0% complete
+2025-09-04 19:12:23,657 - INFO - 5 words found. Now processing verse number 233 out of 2090907
+2025-09-04 19:12:23,669 - INFO - 0% complete
+2025-09-04 19:12:23,669 - INFO - 5 words found. Now processing verse number 234 out of 2090907
+2025-09-04 19:12:23,686 - INFO - 0% complete
+2025-09-04 19:12:23,686 - INFO - 5 words found. Now processing verse number 235 out of 2090907
+2025-09-04 19:12:23,702 - INFO - 0% complete
+2025-09-04 19:12:23,702 - INFO - 5 words found. Now processing verse number 236 out of 2090907
+2025-09-04 19:12:23,718 - INFO - 0% complete
+2025-09-04 19:12:23,718 - INFO - 5 words found. Now processing verse number 237 out of 2090907
+2025-09-04 19:12:23,738 - INFO - 0% complete
+2025-09-04 19:12:23,740 - INFO - 5 words found. Now processing verse number 238 out of 2090907
+2025-09-04 19:12:23,754 - INFO - 0% complete
+2025-09-04 19:12:23,754 - INFO - 5 words found. Now processing verse number 239 out of 2090907
+2025-09-04 19:12:23,767 - INFO - 0% complete
+2025-09-04 19:12:23,767 - INFO - 5 words found. Now processing verse number 240 out of 2090907
+2025-09-04 19:12:23,792 - INFO - 0% complete
+2025-09-04 19:12:23,796 - INFO - 5 words found. Now processing verse number 241 out of 2090907
+2025-09-04 19:12:23,808 - INFO - 0% complete
+2025-09-04 19:12:23,808 - INFO - 5 words found. Now processing verse number 242 out of 2090907
+2025-09-04 19:12:23,837 - INFO - 0% complete
+2025-09-04 19:12:23,837 - INFO - 5 words found. Now processing verse number 243 out of 2090907
+2025-09-04 19:12:23,849 - INFO - 0% complete
+2025-09-04 19:12:23,858 - INFO - 5 words found. Now processing verse number 244 out of 2090907
+2025-09-04 19:12:23,866 - INFO - 0% complete
+2025-09-04 19:12:23,866 - INFO - 5 words found. Now processing verse number 245 out of 2090907
+2025-09-04 19:12:23,882 - INFO - 0% complete
+2025-09-04 19:12:23,882 - INFO - 5 words found. Now processing verse number 246 out of 2090907
+2025-09-04 19:12:23,899 - INFO - 0% complete
+2025-09-04 19:12:23,899 - INFO - 5 words found. Now processing verse number 247 out of 2090907
+2025-09-04 19:12:23,907 - INFO - 0% complete
+2025-09-04 19:12:23,907 - INFO - 5 words found. Now processing verse number 248 out of 2090907
+2025-09-04 19:12:23,924 - INFO - 0% complete
+2025-09-04 19:12:23,924 - INFO - 5 words found. Now processing verse number 249 out of 2090907
+2025-09-04 19:12:23,944 - INFO - 0% complete
+2025-09-04 19:12:23,944 - INFO - 5 words found. Now processing verse number 250 out of 2090907
+2025-09-04 19:12:23,957 - INFO - 0% complete
+2025-09-04 19:12:23,957 - INFO - 5 words found. Now processing verse number 251 out of 2090907
+2025-09-04 19:12:23,973 - INFO - 0% complete
+2025-09-04 19:12:23,973 - INFO - 5 words found. Now processing verse number 252 out of 2090907
+2025-09-04 19:12:23,981 - INFO - 0% complete
+2025-09-04 19:12:23,981 - INFO - 5 words found. Now processing verse number 253 out of 2090907
+2025-09-04 19:12:23,990 - INFO - 0% complete
+2025-09-04 19:12:23,990 - INFO - 5 words found. Now processing verse number 254 out of 2090907
+2025-09-04 19:12:23,998 - INFO - 0% complete
+2025-09-04 19:12:23,998 - INFO - 5 words found. Now processing verse number 255 out of 2090907
+2025-09-04 19:12:24,014 - INFO - 0% complete
+2025-09-04 19:12:24,014 - INFO - 5 words found. Now processing verse number 256 out of 2090907
+2025-09-04 19:12:24,023 - INFO - 0% complete
+2025-09-04 19:12:24,023 - INFO - 5 words found. Now processing verse number 257 out of 2090907
+2025-09-04 19:12:24,031 - INFO - 0% complete
+2025-09-04 19:12:24,031 - INFO - 5 words found. Now processing verse number 258 out of 2090907
+2025-09-04 19:12:24,048 - INFO - 0% complete
+2025-09-04 19:12:24,048 - INFO - 5 words found. Now processing verse number 259 out of 2090907
+2025-09-04 19:12:24,057 - INFO - 0% complete
+2025-09-04 19:12:24,057 - INFO - 5 words found. Now processing verse number 260 out of 2090907
+2025-09-04 19:12:24,080 - INFO - 0% complete
+2025-09-04 19:12:24,080 - INFO - 5 words found. Now processing verse number 261 out of 2090907
+2025-09-04 19:12:24,096 - INFO - 0% complete
+2025-09-04 19:12:24,096 - INFO - 5 words found. Now processing verse number 262 out of 2090907
+2025-09-04 19:12:24,105 - INFO - 0% complete
+2025-09-04 19:12:24,105 - INFO - 5 words found. Now processing verse number 263 out of 2090907
+2025-09-04 19:12:24,121 - INFO - 0% complete
+2025-09-04 19:12:24,121 - INFO - 5 words found. Now processing verse number 264 out of 2090907
+2025-09-04 19:12:24,130 - INFO - 0% complete
+2025-09-04 19:12:24,130 - INFO - 5 words found. Now processing verse number 265 out of 2090907
+2025-09-04 19:12:24,137 - INFO - 0% complete
+2025-09-04 19:12:24,137 - INFO - 5 words found. Now processing verse number 266 out of 2090907
+2025-09-04 19:12:24,145 - INFO - 0% complete
+2025-09-04 19:12:24,145 - INFO - 5 words found. Now processing verse number 267 out of 2090907
+2025-09-04 19:12:24,145 - INFO - 0% complete
+2025-09-04 19:12:24,145 - INFO - 5 words found. Now processing verse number 268 out of 2090907
+2025-09-04 19:12:24,154 - INFO - 0% complete
+2025-09-04 19:12:24,154 - INFO - 5 words found. Now processing verse number 269 out of 2090907
+2025-09-04 19:12:24,163 - INFO - 0% complete
+2025-09-04 19:12:24,163 - INFO - 5 words found. Now processing verse number 270 out of 2090907
+2025-09-04 19:12:24,170 - INFO - 0% complete
+2025-09-04 19:12:24,170 - INFO - 5 words found. Now processing verse number 271 out of 2090907
+2025-09-04 19:12:24,184 - INFO - 0% complete
+2025-09-04 19:12:24,184 - INFO - 5 words found. Now processing verse number 272 out of 2090907
+2025-09-04 19:12:24,203 - INFO - 0% complete
+2025-09-04 19:12:24,203 - INFO - 5 words found. Now processing verse number 273 out of 2090907
+2025-09-04 19:12:24,220 - INFO - 0% complete
+2025-09-04 19:12:24,220 - INFO - 5 words found. Now processing verse number 274 out of 2090907
+2025-09-04 19:12:24,236 - INFO - 0% complete
+2025-09-04 19:12:24,245 - INFO - 5 words found. Now processing verse number 275 out of 2090907
+2025-09-04 19:12:24,253 - INFO - 0% complete
+2025-09-04 19:12:24,253 - INFO - 5 words found. Now processing verse number 276 out of 2090907
+2025-09-04 19:12:24,263 - INFO - 0% complete
+2025-09-04 19:12:24,263 - INFO - 5 words found. Now processing verse number 277 out of 2090907
+2025-09-04 19:12:24,269 - INFO - 0% complete
+2025-09-04 19:12:24,269 - INFO - 5 words found. Now processing verse number 278 out of 2090907
+2025-09-04 19:12:24,290 - INFO - 0% complete
+2025-09-04 19:12:24,290 - INFO - 5 words found. Now processing verse number 279 out of 2090907
+2025-09-04 19:12:24,302 - INFO - 0% complete
+2025-09-04 19:12:24,302 - INFO - 5 words found. Now processing verse number 280 out of 2090907
+2025-09-04 19:12:24,318 - INFO - 0% complete
+2025-09-04 19:12:24,318 - INFO - 5 words found. Now processing verse number 281 out of 2090907
+2025-09-04 19:12:24,335 - INFO - 0% complete
+2025-09-04 19:12:24,335 - INFO - 5 words found. Now processing verse number 282 out of 2090907
+2025-09-04 19:12:24,351 - INFO - 0% complete
+2025-09-04 19:12:24,351 - INFO - 5 words found. Now processing verse number 283 out of 2090907
+2025-09-04 19:12:24,368 - INFO - 0% complete
+2025-09-04 19:12:24,368 - INFO - 5 words found. Now processing verse number 284 out of 2090907
+2025-09-04 19:12:24,384 - INFO - 0% complete
+2025-09-04 19:12:24,384 - INFO - 5 words found. Now processing verse number 285 out of 2090907
+2025-09-04 19:12:24,400 - INFO - 0% complete
+2025-09-04 19:12:24,400 - INFO - 5 words found. Now processing verse number 286 out of 2090907
+2025-09-04 19:12:24,416 - INFO - 0% complete
+2025-09-04 19:12:24,416 - INFO - 5 words found. Now processing verse number 287 out of 2090907
+2025-09-04 19:12:24,426 - INFO - 0% complete
+2025-09-04 19:12:24,426 - INFO - 5 words found. Now processing verse number 288 out of 2090907
+2025-09-04 19:12:24,441 - INFO - 0% complete
+2025-09-04 19:12:24,441 - INFO - 5 words found. Now processing verse number 289 out of 2090907
+2025-09-04 19:12:24,452 - INFO - 0% complete
+2025-09-04 19:12:24,452 - INFO - 5 words found. Now processing verse number 290 out of 2090907
+2025-09-04 19:12:24,468 - INFO - 0% complete
+2025-09-04 19:12:24,468 - INFO - 5 words found. Now processing verse number 291 out of 2090907
+2025-09-04 19:12:24,525 - INFO - 0% complete
+2025-09-04 19:12:24,525 - INFO - 5 words found. Now processing verse number 292 out of 2090907
+2025-09-04 19:12:24,547 - INFO - 0% complete
+2025-09-04 19:12:24,547 - INFO - 5 words found. Now processing verse number 293 out of 2090907
+2025-09-04 19:12:24,563 - INFO - 0% complete
+2025-09-04 19:12:24,572 - INFO - 5 words found. Now processing verse number 294 out of 2090907
+2025-09-04 19:12:24,585 - INFO - 0% complete
+2025-09-04 19:12:24,585 - INFO - 5 words found. Now processing verse number 295 out of 2090907
+2025-09-04 19:12:24,603 - INFO - 0% complete
+2025-09-04 19:12:24,603 - INFO - 5 words found. Now processing verse number 296 out of 2090907
+2025-09-04 19:12:24,620 - INFO - 0% complete
+2025-09-04 19:12:24,620 - INFO - 5 words found. Now processing verse number 297 out of 2090907
+2025-09-04 19:12:24,636 - INFO - 0% complete
+2025-09-04 19:12:24,636 - INFO - 5 words found. Now processing verse number 298 out of 2090907
+2025-09-04 19:12:24,652 - INFO - 0% complete
+2025-09-04 19:12:24,652 - INFO - 5 words found. Now processing verse number 299 out of 2090907
+2025-09-04 19:12:24,673 - INFO - 0% complete
+2025-09-04 19:12:24,673 - INFO - 5 words found. Now processing verse number 300 out of 2090907
+2025-09-04 19:12:24,682 - INFO - 0% complete
+2025-09-04 19:12:24,682 - INFO - 5 words found. Now processing verse number 301 out of 2090907
+2025-09-04 19:12:24,690 - INFO - 0% complete
+2025-09-04 19:12:24,690 - INFO - 5 words found. Now processing verse number 302 out of 2090907
+2025-09-04 19:12:24,697 - INFO - 0% complete
+2025-09-04 19:12:24,697 - INFO - 5 words found. Now processing verse number 303 out of 2090907
+2025-09-04 19:12:24,711 - INFO - 0% complete
+2025-09-04 19:12:24,711 - INFO - 5 words found. Now processing verse number 304 out of 2090907
+2025-09-04 19:12:24,719 - INFO - 0% complete
+2025-09-04 19:12:24,719 - INFO - 5 words found. Now processing verse number 305 out of 2090907
+2025-09-04 19:12:24,727 - INFO - 0% complete
+2025-09-04 19:12:24,727 - INFO - 5 words found. Now processing verse number 306 out of 2090907
+2025-09-04 19:12:24,744 - INFO - 0% complete
+2025-09-04 19:12:24,744 - INFO - 5 words found. Now processing verse number 307 out of 2090907
+2025-09-04 19:12:24,760 - INFO - 0% complete
+2025-09-04 19:12:24,760 - INFO - 5 words found. Now processing verse number 308 out of 2090907
+2025-09-04 19:12:24,768 - INFO - 0% complete
+2025-09-04 19:12:24,768 - INFO - 5 words found. Now processing verse number 309 out of 2090907
+2025-09-04 19:12:24,785 - INFO - 0% complete
+2025-09-04 19:12:24,785 - INFO - 5 words found. Now processing verse number 310 out of 2090907
+2025-09-04 19:12:24,797 - INFO - 0% complete
+2025-09-04 19:12:24,797 - INFO - 5 words found. Now processing verse number 311 out of 2090907
+2025-09-04 19:12:24,809 - INFO - 0% complete
+2025-09-04 19:12:24,809 - INFO - 5 words found. Now processing verse number 312 out of 2090907
+2025-09-04 19:12:24,826 - INFO - 0% complete
+2025-09-04 19:12:24,826 - INFO - 5 words found. Now processing verse number 313 out of 2090907
+2025-09-04 19:12:24,834 - INFO - 0% complete
+2025-09-04 19:12:24,834 - INFO - 5 words found. Now processing verse number 314 out of 2090907
+2025-09-04 19:12:24,850 - INFO - 0% complete
+2025-09-04 19:12:24,850 - INFO - 5 words found. Now processing verse number 315 out of 2090907
+2025-09-04 19:12:24,858 - INFO - 0% complete
+2025-09-04 19:12:24,858 - INFO - 5 words found. Now processing verse number 316 out of 2090907
+2025-09-04 19:12:24,867 - INFO - 0% complete
+2025-09-04 19:12:24,875 - INFO - 5 words found. Now processing verse number 317 out of 2090907
+2025-09-04 19:12:24,884 - INFO - 0% complete
+2025-09-04 19:12:24,884 - INFO - 5 words found. Now processing verse number 318 out of 2090907
+2025-09-04 19:12:24,900 - INFO - 0% complete
+2025-09-04 19:12:24,900 - INFO - 5 words found. Now processing verse number 319 out of 2090907
+2025-09-04 19:12:24,925 - INFO - 0% complete
+2025-09-04 19:12:24,925 - INFO - 5 words found. Now processing verse number 320 out of 2090907
+2025-09-04 19:12:24,942 - INFO - 0% complete
+2025-09-04 19:12:24,942 - INFO - 5 words found. Now processing verse number 321 out of 2090907
+2025-09-04 19:12:24,952 - INFO - 0% complete
+2025-09-04 19:12:24,952 - INFO - 5 words found. Now processing verse number 322 out of 2090907
+2025-09-04 19:12:24,983 - INFO - 0% complete
+2025-09-04 19:12:24,983 - INFO - 5 words found. Now processing verse number 323 out of 2090907
+2025-09-04 19:12:25,008 - INFO - 0% complete
+2025-09-04 19:12:25,008 - INFO - 5 words found. Now processing verse number 324 out of 2090907
+2025-09-04 19:12:25,033 - INFO - 0% complete
+2025-09-04 19:12:25,033 - INFO - 5 words found. Now processing verse number 325 out of 2090907
+2025-09-04 19:12:25,049 - INFO - 0% complete
+2025-09-04 19:12:25,049 - INFO - 5 words found. Now processing verse number 326 out of 2090907
+2025-09-04 19:12:25,077 - INFO - 0% complete
+2025-09-04 19:12:25,077 - INFO - 5 words found. Now processing verse number 327 out of 2090907
+2025-09-04 19:12:25,098 - INFO - 0% complete
+2025-09-04 19:12:25,098 - INFO - 5 words found. Now processing verse number 328 out of 2090907
+2025-09-04 19:12:25,113 - INFO - 0% complete
+2025-09-04 19:12:25,113 - INFO - 5 words found. Now processing verse number 329 out of 2090907
+2025-09-04 19:12:25,127 - INFO - 0% complete
+2025-09-04 19:12:25,127 - INFO - 5 words found. Now processing verse number 330 out of 2090907
+2025-09-04 19:12:25,153 - INFO - 0% complete
+2025-09-04 19:12:25,153 - INFO - 5 words found. Now processing verse number 331 out of 2090907
+2025-09-04 19:12:25,167 - INFO - 0% complete
+2025-09-04 19:12:25,167 - INFO - 5 words found. Now processing verse number 332 out of 2090907
+2025-09-04 19:12:25,183 - INFO - 0% complete
+2025-09-04 19:12:25,183 - INFO - 5 words found. Now processing verse number 333 out of 2090907
+2025-09-04 19:12:25,200 - INFO - 0% complete
+2025-09-04 19:12:25,200 - INFO - 5 words found. Now processing verse number 334 out of 2090907
+2025-09-04 19:12:25,220 - INFO - 0% complete
+2025-09-04 19:12:25,220 - INFO - 5 words found. Now processing verse number 335 out of 2090907
+2025-09-04 19:12:25,233 - INFO - 0% complete
+2025-09-04 19:12:25,233 - INFO - 5 words found. Now processing verse number 336 out of 2090907
+2025-09-04 19:12:25,258 - INFO - 0% complete
+2025-09-04 19:12:25,258 - INFO - 5 words found. Now processing verse number 337 out of 2090907
+2025-09-04 19:12:25,280 - INFO - 0% complete
+2025-09-04 19:12:25,280 - INFO - 5 words found. Now processing verse number 338 out of 2090907
+2025-09-04 19:12:25,291 - INFO - 0% complete
+2025-09-04 19:12:25,291 - INFO - 5 words found. Now processing verse number 339 out of 2090907
+2025-09-04 19:12:25,308 - INFO - 0% complete
+2025-09-04 19:12:25,308 - INFO - 5 words found. Now processing verse number 340 out of 2090907
+2025-09-04 19:12:25,324 - INFO - 0% complete
+2025-09-04 19:12:25,324 - INFO - 5 words found. Now processing verse number 341 out of 2090907
+2025-09-04 19:12:25,334 - INFO - 0% complete
+2025-09-04 19:12:25,334 - INFO - 5 words found. Now processing verse number 342 out of 2090907
+2025-09-04 19:12:25,350 - INFO - 0% complete
+2025-09-04 19:12:25,350 - INFO - 5 words found. Now processing verse number 343 out of 2090907
+2025-09-04 19:12:25,371 - INFO - 0% complete
+2025-09-04 19:12:25,371 - INFO - 5 words found. Now processing verse number 344 out of 2090907
+2025-09-04 19:12:25,389 - INFO - 0% complete
+2025-09-04 19:12:25,389 - INFO - 5 words found. Now processing verse number 345 out of 2090907
+2025-09-04 19:12:25,398 - INFO - 0% complete
+2025-09-04 19:12:25,398 - INFO - 5 words found. Now processing verse number 346 out of 2090907
+2025-09-04 19:12:25,414 - INFO - 0% complete
+2025-09-04 19:12:25,414 - INFO - 5 words found. Now processing verse number 347 out of 2090907
+2025-09-04 19:12:25,431 - INFO - 0% complete
+2025-09-04 19:12:25,431 - INFO - 5 words found. Now processing verse number 348 out of 2090907
+2025-09-04 19:12:25,450 - INFO - 0% complete
+2025-09-04 19:12:25,450 - INFO - 5 words found. Now processing verse number 349 out of 2090907
+2025-09-04 19:12:25,472 - INFO - 0% complete
+2025-09-04 19:12:25,472 - INFO - 5 words found. Now processing verse number 350 out of 2090907
+2025-09-04 19:12:25,480 - INFO - 0% complete
+2025-09-04 19:12:25,480 - INFO - 5 words found. Now processing verse number 351 out of 2090907
+2025-09-04 19:12:25,505 - INFO - 0% complete
+2025-09-04 19:12:25,505 - INFO - 5 words found. Now processing verse number 352 out of 2090907
+2025-09-04 19:12:25,553 - INFO - 0% complete
+2025-09-04 19:12:25,553 - INFO - 5 words found. Now processing verse number 353 out of 2090907
+2025-09-04 19:12:25,573 - INFO - 0% complete
+2025-09-04 19:12:25,573 - INFO - 5 words found. Now processing verse number 354 out of 2090907
+2025-09-04 19:12:25,585 - INFO - 0% complete
+2025-09-04 19:12:25,585 - INFO - 5 words found. Now processing verse number 355 out of 2090907
+2025-09-04 19:12:25,602 - INFO - 0% complete
+2025-09-04 19:12:25,602 - INFO - 5 words found. Now processing verse number 356 out of 2090907
+2025-09-04 19:12:25,618 - INFO - 0% complete
+2025-09-04 19:12:25,618 - INFO - 5 words found. Now processing verse number 357 out of 2090907
+2025-09-04 19:12:25,638 - INFO - 0% complete
+2025-09-04 19:12:25,638 - INFO - 5 words found. Now processing verse number 358 out of 2090907
+2025-09-04 19:12:25,651 - INFO - 0% complete
+2025-09-04 19:12:25,651 - INFO - 5 words found. Now processing verse number 359 out of 2090907
+2025-09-04 19:12:25,669 - INFO - 0% complete
+2025-09-04 19:12:25,669 - INFO - 5 words found. Now processing verse number 360 out of 2090907
+2025-09-04 19:12:25,736 - INFO - 0% complete
+2025-09-04 19:12:25,736 - INFO - 6 words found. Now processing verse number 361 out of 2090907
+2025-09-04 19:12:25,754 - INFO - 0% complete
+2025-09-04 19:12:25,754 - INFO - 6 words found. Now processing verse number 362 out of 2090907
+2025-09-04 19:12:25,779 - INFO - 0% complete
+2025-09-04 19:12:25,779 - INFO - 6 words found. Now processing verse number 363 out of 2090907
+2025-09-04 19:12:25,811 - INFO - 0% complete
+2025-09-04 19:12:25,811 - INFO - 6 words found. Now processing verse number 364 out of 2090907
+2025-09-04 19:12:25,838 - INFO - 0% complete
+2025-09-04 19:12:25,838 - INFO - 6 words found. Now processing verse number 365 out of 2090907
+2025-09-04 19:12:25,852 - INFO - 0% complete
+2025-09-04 19:12:25,852 - INFO - 6 words found. Now processing verse number 366 out of 2090907
+2025-09-04 19:12:25,871 - INFO - 0% complete
+2025-09-04 19:12:25,871 - INFO - 6 words found. Now processing verse number 367 out of 2090907
+2025-09-04 19:12:25,889 - INFO - 0% complete
+2025-09-04 19:12:25,889 - INFO - 6 words found. Now processing verse number 368 out of 2090907
+2025-09-04 19:12:25,900 - INFO - 0% complete
+2025-09-04 19:12:25,900 - INFO - 6 words found. Now processing verse number 369 out of 2090907
+2025-09-04 19:12:25,925 - INFO - 0% complete
+2025-09-04 19:12:25,925 - INFO - 6 words found. Now processing verse number 370 out of 2090907
+2025-09-04 19:12:25,941 - INFO - 0% complete
+2025-09-04 19:12:25,941 - INFO - 6 words found. Now processing verse number 371 out of 2090907
+2025-09-04 19:12:25,957 - INFO - 0% complete
+2025-09-04 19:12:25,957 - INFO - 6 words found. Now processing verse number 372 out of 2090907
+2025-09-04 19:12:25,966 - INFO - 0% complete
+2025-09-04 19:12:25,966 - INFO - 6 words found. Now processing verse number 373 out of 2090907
+2025-09-04 19:12:25,982 - INFO - 0% complete
+2025-09-04 19:12:25,982 - INFO - 6 words found. Now processing verse number 374 out of 2090907
+2025-09-04 19:12:25,998 - INFO - 0% complete
+2025-09-04 19:12:25,998 - INFO - 6 words found. Now processing verse number 375 out of 2090907
+2025-09-04 19:12:26,015 - INFO - 0% complete
+2025-09-04 19:12:26,015 - INFO - 6 words found. Now processing verse number 376 out of 2090907
+2025-09-04 19:12:26,023 - INFO - 0% complete
+2025-09-04 19:12:26,023 - INFO - 6 words found. Now processing verse number 377 out of 2090907
+2025-09-04 19:12:26,040 - INFO - 0% complete
+2025-09-04 19:12:26,040 - INFO - 6 words found. Now processing verse number 378 out of 2090907
+2025-09-04 19:12:26,048 - INFO - 0% complete
+2025-09-04 19:12:26,048 - INFO - 6 words found. Now processing verse number 379 out of 2090907
+2025-09-04 19:12:26,073 - INFO - 0% complete
+2025-09-04 19:12:26,073 - INFO - 6 words found. Now processing verse number 380 out of 2090907
+2025-09-04 19:12:26,090 - INFO - 0% complete
+2025-09-04 19:12:26,090 - INFO - 6 words found. Now processing verse number 381 out of 2090907
+2025-09-04 19:12:26,106 - INFO - 0% complete
+2025-09-04 19:12:26,106 - INFO - 6 words found. Now processing verse number 382 out of 2090907
+2025-09-04 19:12:26,114 - INFO - 0% complete
+2025-09-04 19:12:26,114 - INFO - 6 words found. Now processing verse number 383 out of 2090907
+2025-09-04 19:12:26,131 - INFO - 0% complete
+2025-09-04 19:12:26,131 - INFO - 6 words found. Now processing verse number 384 out of 2090907
+2025-09-04 19:12:26,147 - INFO - 0% complete
+2025-09-04 19:12:26,147 - INFO - 6 words found. Now processing verse number 385 out of 2090907
+2025-09-04 19:12:26,155 - INFO - 0% complete
+2025-09-04 19:12:26,155 - INFO - 6 words found. Now processing verse number 386 out of 2090907
+2025-09-04 19:12:26,179 - INFO - 0% complete
+2025-09-04 19:12:26,179 - INFO - 6 words found. Now processing verse number 387 out of 2090907
+2025-09-04 19:12:26,188 - INFO - 0% complete
+2025-09-04 19:12:26,188 - INFO - 6 words found. Now processing verse number 388 out of 2090907
+2025-09-04 19:12:26,213 - INFO - 0% complete
+2025-09-04 19:12:26,213 - INFO - 6 words found. Now processing verse number 389 out of 2090907
+2025-09-04 19:12:26,221 - INFO - 0% complete
+2025-09-04 19:12:26,221 - INFO - 6 words found. Now processing verse number 390 out of 2090907
+2025-09-04 19:12:26,237 - INFO - 0% complete
+2025-09-04 19:12:26,237 - INFO - 6 words found. Now processing verse number 391 out of 2090907
+2025-09-04 19:12:26,246 - INFO - 0% complete
+2025-09-04 19:12:26,246 - INFO - 6 words found. Now processing verse number 392 out of 2090907
+2025-09-04 19:12:26,262 - INFO - 0% complete
+2025-09-04 19:12:26,262 - INFO - 6 words found. Now processing verse number 393 out of 2090907
+2025-09-04 19:12:26,271 - INFO - 0% complete
+2025-09-04 19:12:26,271 - INFO - 6 words found. Now processing verse number 394 out of 2090907
+2025-09-04 19:12:26,287 - INFO - 0% complete
+2025-09-04 19:12:26,287 - INFO - 6 words found. Now processing verse number 395 out of 2090907
+2025-09-04 19:12:26,299 - INFO - 0% complete
+2025-09-04 19:12:26,299 - INFO - 6 words found. Now processing verse number 396 out of 2090907
+2025-09-04 19:12:26,312 - INFO - 0% complete
+2025-09-04 19:12:26,312 - INFO - 6 words found. Now processing verse number 397 out of 2090907
+2025-09-04 19:12:26,321 - INFO - 0% complete
+2025-09-04 19:12:26,321 - INFO - 6 words found. Now processing verse number 398 out of 2090907
+2025-09-04 19:12:26,329 - INFO - 0% complete
+2025-09-04 19:12:26,329 - INFO - 6 words found. Now processing verse number 399 out of 2090907
+2025-09-04 19:12:26,346 - INFO - 0% complete
+2025-09-04 19:12:26,346 - INFO - 6 words found. Now processing verse number 400 out of 2090907
+2025-09-04 19:12:26,354 - INFO - 0% complete
+2025-09-04 19:12:26,354 - INFO - 6 words found. Now processing verse number 401 out of 2090907
+2025-09-04 19:12:26,371 - INFO - 0% complete
+2025-09-04 19:12:26,371 - INFO - 6 words found. Now processing verse number 402 out of 2090907
+2025-09-04 19:12:26,390 - INFO - 0% complete
+2025-09-04 19:12:26,390 - INFO - 6 words found. Now processing verse number 403 out of 2090907
+2025-09-04 19:12:26,404 - INFO - 0% complete
+2025-09-04 19:12:26,404 - INFO - 6 words found. Now processing verse number 404 out of 2090907
+2025-09-04 19:12:26,412 - INFO - 0% complete
+2025-09-04 19:12:26,412 - INFO - 6 words found. Now processing verse number 405 out of 2090907
+2025-09-04 19:12:26,420 - INFO - 0% complete
+2025-09-04 19:12:26,420 - INFO - 6 words found. Now processing verse number 406 out of 2090907
+2025-09-04 19:12:26,429 - INFO - 0% complete
+2025-09-04 19:12:26,429 - INFO - 6 words found. Now processing verse number 407 out of 2090907
+2025-09-04 19:12:26,445 - INFO - 0% complete
+2025-09-04 19:12:26,445 - INFO - 6 words found. Now processing verse number 408 out of 2090907
+2025-09-04 19:12:26,456 - INFO - 0% complete
+2025-09-04 19:12:26,456 - INFO - 6 words found. Now processing verse number 409 out of 2090907
+2025-09-04 19:12:26,470 - INFO - 0% complete
+2025-09-04 19:12:26,470 - INFO - 6 words found. Now processing verse number 410 out of 2090907
+2025-09-04 19:12:26,530 - INFO - 0% complete
+2025-09-04 19:12:26,530 - INFO - 6 words found. Now processing verse number 411 out of 2090907
+2025-09-04 19:12:26,557 - INFO - 0% complete
+2025-09-04 19:12:26,557 - INFO - 6 words found. Now processing verse number 412 out of 2090907
+2025-09-04 19:12:26,585 - INFO - 0% complete
+2025-09-04 19:12:26,586 - INFO - 6 words found. Now processing verse number 413 out of 2090907
+2025-09-04 19:12:26,601 - INFO - 0% complete
+2025-09-04 19:12:26,601 - INFO - 6 words found. Now processing verse number 414 out of 2090907
+2025-09-04 19:12:26,618 - INFO - 0% complete
+2025-09-04 19:12:26,618 - INFO - 6 words found. Now processing verse number 415 out of 2090907
+2025-09-04 19:12:26,635 - INFO - 0% complete
+2025-09-04 19:12:26,635 - INFO - 6 words found. Now processing verse number 416 out of 2090907
+2025-09-04 19:12:26,644 - INFO - 0% complete
+2025-09-04 19:12:26,644 - INFO - 6 words found. Now processing verse number 417 out of 2090907
+2025-09-04 19:12:26,659 - INFO - 0% complete
+2025-09-04 19:12:26,659 - INFO - 6 words found. Now processing verse number 418 out of 2090907
+2025-09-04 19:12:26,686 - INFO - 0% complete
+2025-09-04 19:12:26,686 - INFO - 6 words found. Now processing verse number 419 out of 2090907
+2025-09-04 19:12:26,699 - INFO - 0% complete
+2025-09-04 19:12:26,700 - INFO - 6 words found. Now processing verse number 420 out of 2090907
+2025-09-04 19:12:26,712 - INFO - 0% complete
+2025-09-04 19:12:26,712 - INFO - 6 words found. Now processing verse number 421 out of 2090907
+2025-09-04 19:12:26,734 - INFO - 0% complete
+2025-09-04 19:12:26,734 - INFO - 6 words found. Now processing verse number 422 out of 2090907
+2025-09-04 19:12:26,750 - INFO - 0% complete
+2025-09-04 19:12:26,750 - INFO - 6 words found. Now processing verse number 423 out of 2090907
+2025-09-04 19:12:26,766 - INFO - 0% complete
+2025-09-04 19:12:26,766 - INFO - 6 words found. Now processing verse number 424 out of 2090907
+2025-09-04 19:12:26,778 - INFO - 0% complete
+2025-09-04 19:12:26,778 - INFO - 6 words found. Now processing verse number 425 out of 2090907
+2025-09-04 19:12:26,794 - INFO - 0% complete
+2025-09-04 19:12:26,796 - INFO - 6 words found. Now processing verse number 426 out of 2090907
+2025-09-04 19:12:26,808 - INFO - 0% complete
+2025-09-04 19:12:26,808 - INFO - 6 words found. Now processing verse number 427 out of 2090907
+2025-09-04 19:12:26,825 - INFO - 0% complete
+2025-09-04 19:12:26,825 - INFO - 6 words found. Now processing verse number 428 out of 2090907
+2025-09-04 19:12:26,841 - INFO - 0% complete
+2025-09-04 19:12:26,841 - INFO - 6 words found. Now processing verse number 429 out of 2090907
+2025-09-04 19:12:26,857 - INFO - 0% complete
+2025-09-04 19:12:26,857 - INFO - 6 words found. Now processing verse number 430 out of 2090907
+2025-09-04 19:12:26,881 - INFO - 0% complete
+2025-09-04 19:12:26,881 - INFO - 6 words found. Now processing verse number 431 out of 2090907
+2025-09-04 19:12:26,899 - INFO - 0% complete
+2025-09-04 19:12:26,899 - INFO - 6 words found. Now processing verse number 432 out of 2090907
+2025-09-04 19:12:26,922 - INFO - 0% complete
+2025-09-04 19:12:26,922 - INFO - 6 words found. Now processing verse number 433 out of 2090907
+2025-09-04 19:12:26,941 - INFO - 0% complete
+2025-09-04 19:12:26,941 - INFO - 6 words found. Now processing verse number 434 out of 2090907
+2025-09-04 19:12:27,020 - INFO - 0% complete
+2025-09-04 19:12:27,020 - INFO - 7 words found. Now processing verse number 435 out of 2090907
+2025-09-04 19:12:27,048 - INFO - 0% complete
+2025-09-04 19:12:27,048 - INFO - 7 words found. Now processing verse number 436 out of 2090907
+2025-09-04 19:12:27,061 - INFO - 0% complete
+2025-09-04 19:12:27,061 - INFO - 7 words found. Now processing verse number 437 out of 2090907
+2025-09-04 19:12:27,092 - INFO - 0% complete
+2025-09-04 19:12:27,092 - INFO - 7 words found. Now processing verse number 438 out of 2090907
+2025-09-04 19:12:27,108 - INFO - 0% complete
+2025-09-04 19:12:27,108 - INFO - 7 words found. Now processing verse number 439 out of 2090907
+2025-09-04 19:12:27,141 - INFO - 0% complete
+2025-09-04 19:12:27,141 - INFO - 7 words found. Now processing verse number 440 out of 2090907
+2025-09-04 19:12:27,166 - INFO - 0% complete
+2025-09-04 19:12:27,166 - INFO - 7 words found. Now processing verse number 441 out of 2090907
+2025-09-04 19:12:27,191 - INFO - 0% complete
+2025-09-04 19:12:27,191 - INFO - 7 words found. Now processing verse number 442 out of 2090907
+2025-09-04 19:12:27,216 - INFO - 0% complete
+2025-09-04 19:12:27,216 - INFO - 7 words found. Now processing verse number 443 out of 2090907
+2025-09-04 19:12:27,224 - INFO - 0% complete
+2025-09-04 19:12:27,224 - INFO - 7 words found. Now processing verse number 444 out of 2090907
+2025-09-04 19:12:27,284 - INFO - 0% complete
+2025-09-04 19:12:27,286 - INFO - 7 words found. Now processing verse number 445 out of 2090907
+2025-09-04 19:12:27,305 - INFO - 0% complete
+2025-09-04 19:12:27,305 - INFO - 7 words found. Now processing verse number 446 out of 2090907
+2025-09-04 19:12:27,315 - INFO - 0% complete
+2025-09-04 19:12:27,315 - INFO - 7 words found. Now processing verse number 447 out of 2090907
+2025-09-04 19:12:27,331 - INFO - 0% complete
+2025-09-04 19:12:27,331 - INFO - 7 words found. Now processing verse number 448 out of 2090907
+2025-09-04 19:12:27,348 - INFO - 0% complete
+2025-09-04 19:12:27,348 - INFO - 7 words found. Now processing verse number 449 out of 2090907
+2025-09-04 19:12:27,364 - INFO - 0% complete
+2025-09-04 19:12:27,364 - INFO - 7 words found. Now processing verse number 450 out of 2090907
+2025-09-04 19:12:27,373 - INFO - 0% complete
+2025-09-04 19:12:27,373 - INFO - 7 words found. Now processing verse number 451 out of 2090907
+2025-09-04 19:12:27,388 - INFO - 0% complete
+2025-09-04 19:12:27,388 - INFO - 7 words found. Now processing verse number 452 out of 2090907
+2025-09-04 19:12:27,405 - INFO - 0% complete
+2025-09-04 19:12:27,405 - INFO - 7 words found. Now processing verse number 453 out of 2090907
+2025-09-04 19:12:27,429 - INFO - 0% complete
+2025-09-04 19:12:27,429 - INFO - 7 words found. Now processing verse number 454 out of 2090907
+2025-09-04 19:12:27,437 - INFO - 0% complete
+2025-09-04 19:12:27,437 - INFO - 7 words found. Now processing verse number 455 out of 2090907
+2025-09-04 19:12:27,453 - INFO - 0% complete
+2025-09-04 19:12:27,453 - INFO - 7 words found. Now processing verse number 456 out of 2090907
+2025-09-04 19:12:27,469 - INFO - 0% complete
+2025-09-04 19:12:27,469 - INFO - 7 words found. Now processing verse number 457 out of 2090907
+2025-09-04 19:12:27,485 - INFO - 0% complete
+2025-09-04 19:12:27,485 - INFO - 7 words found. Now processing verse number 458 out of 2090907
+2025-09-04 19:12:27,505 - INFO - 0% complete
+2025-09-04 19:12:27,505 - INFO - 7 words found. Now processing verse number 459 out of 2090907
+2025-09-04 19:12:27,518 - INFO - 0% complete
+2025-09-04 19:12:27,518 - INFO - 7 words found. Now processing verse number 460 out of 2090907
+2025-09-04 19:12:27,535 - INFO - 0% complete
+2025-09-04 19:12:27,535 - INFO - 7 words found. Now processing verse number 461 out of 2090907
+2025-09-04 19:12:27,543 - INFO - 0% complete
+2025-09-04 19:12:27,543 - INFO - 7 words found. Now processing verse number 462 out of 2090907
+2025-09-04 19:12:27,616 - INFO - 0% complete
+2025-09-04 19:12:27,616 - INFO - 8 words found. Now processing verse number 463 out of 2090907
+2025-09-04 19:12:27,641 - INFO - 0% complete
+2025-09-04 19:12:27,641 - INFO - 8 words found. Now processing verse number 464 out of 2090907
+2025-09-04 19:12:27,670 - INFO - 0% complete
+2025-09-04 19:12:27,670 - INFO - 8 words found. Now processing verse number 465 out of 2090907
+2025-09-04 19:12:27,685 - INFO - 0% complete
+2025-09-04 19:12:27,685 - INFO - 8 words found. Now processing verse number 466 out of 2090907
+2025-09-04 19:12:27,709 - INFO - 0% complete
+2025-09-04 19:12:27,709 - INFO - 8 words found. Now processing verse number 467 out of 2090907
+2025-09-04 19:12:27,737 - INFO - 0% complete
+2025-09-04 19:12:27,737 - INFO - 8 words found. Now processing verse number 468 out of 2090907
+2025-09-04 19:12:27,752 - INFO - 0% complete
+2025-09-04 19:12:27,752 - INFO - 8 words found. Now processing verse number 469 out of 2090907
+2025-09-04 19:12:27,776 - INFO - 0% complete
+2025-09-04 19:12:27,776 - INFO - 8 words found. Now processing verse number 470 out of 2090907
+2025-09-04 19:12:27,792 - INFO - 0% complete
+2025-09-04 19:12:27,792 - INFO - 8 words found. Now processing verse number 471 out of 2090907
+2025-09-04 19:12:27,808 - INFO - 0% complete
+2025-09-04 19:12:27,808 - INFO - 8 words found. Now processing verse number 472 out of 2090907
+2025-09-04 19:12:27,825 - INFO - 0% complete
+2025-09-04 19:12:27,825 - INFO - 8 words found. Now processing verse number 473 out of 2090907
+2025-09-04 19:12:27,849 - INFO - 0% complete
+2025-09-04 19:12:27,849 - INFO - 8 words found. Now processing verse number 474 out of 2090907
+2025-09-04 19:12:27,874 - INFO - 0% complete
+2025-09-04 19:12:27,874 - INFO - 8 words found. Now processing verse number 475 out of 2090907
+2025-09-04 19:12:27,882 - INFO - 0% complete
+2025-09-04 19:12:27,890 - INFO - 8 words found. Now processing verse number 476 out of 2090907
+2025-09-04 19:12:27,900 - INFO - 0% complete
+2025-09-04 19:12:27,900 - INFO - 8 words found. Now processing verse number 477 out of 2090907
+2025-09-04 19:12:27,953 - INFO - 0% complete
+2025-09-04 19:12:27,954 - INFO - 8 words found. Now processing verse number 478 out of 2090907
+2025-09-04 19:12:27,973 - INFO - 0% complete
+2025-09-04 19:12:27,973 - INFO - 8 words found. Now processing verse number 479 out of 2090907
+2025-09-04 19:12:27,988 - INFO - 0% complete
+2025-09-04 19:12:27,988 - INFO - 8 words found. Now processing verse number 480 out of 2090907
+2025-09-04 19:12:28,004 - INFO - 0% complete
+2025-09-04 19:12:28,004 - INFO - 8 words found. Now processing verse number 481 out of 2090907
+2025-09-04 19:12:28,020 - INFO - 0% complete
+2025-09-04 19:12:28,020 - INFO - 8 words found. Now processing verse number 482 out of 2090907
+2025-09-04 19:12:28,032 - INFO - 0% complete
+2025-09-04 19:12:28,032 - INFO - 8 words found. Now processing verse number 483 out of 2090907
+2025-09-04 19:12:28,045 - INFO - 0% complete
+2025-09-04 19:12:28,045 - INFO - 8 words found. Now processing verse number 484 out of 2090907
+2025-09-04 19:12:28,061 - INFO - 0% complete
+2025-09-04 19:12:28,061 - INFO - 8 words found. Now processing verse number 485 out of 2090907
+2025-09-04 19:12:28,087 - INFO - 0% complete
+2025-09-04 19:12:28,087 - INFO - 8 words found. Now processing verse number 486 out of 2090907
+2025-09-04 19:12:28,100 - INFO - 0% complete
+2025-09-04 19:12:28,100 - INFO - 8 words found. Now processing verse number 487 out of 2090907
+2025-09-04 19:12:28,111 - INFO - 0% complete
+2025-09-04 19:12:28,111 - INFO - 8 words found. Now processing verse number 488 out of 2090907
+2025-09-04 19:12:28,137 - INFO - 0% complete
+2025-09-04 19:12:28,137 - INFO - 8 words found. Now processing verse number 489 out of 2090907
+2025-09-04 19:12:28,153 - INFO - 0% complete
+2025-09-04 19:12:28,153 - INFO - 8 words found. Now processing verse number 490 out of 2090907
+2025-09-04 19:12:28,169 - INFO - 0% complete
+2025-09-04 19:12:28,169 - INFO - 8 words found. Now processing verse number 491 out of 2090907
+2025-09-04 19:12:28,186 - INFO - 0% complete
+2025-09-04 19:12:28,186 - INFO - 8 words found. Now processing verse number 492 out of 2090907
+2025-09-04 19:12:28,210 - INFO - 0% complete
+2025-09-04 19:12:28,210 - INFO - 8 words found. Now processing verse number 493 out of 2090907
+2025-09-04 19:12:28,237 - INFO - 0% complete
+2025-09-04 19:12:28,237 - INFO - 8 words found. Now processing verse number 494 out of 2090907
+2025-09-04 19:12:28,252 - INFO - 0% complete
+2025-09-04 19:12:28,252 - INFO - 8 words found. Now processing verse number 495 out of 2090907
+2025-09-04 19:12:28,272 - INFO - 0% complete
+2025-09-04 19:12:28,272 - INFO - 8 words found. Now processing verse number 496 out of 2090907
+2025-09-04 19:12:28,289 - INFO - 0% complete
+2025-09-04 19:12:28,289 - INFO - 8 words found. Now processing verse number 497 out of 2090907
+2025-09-04 19:12:28,303 - INFO - 0% complete
+2025-09-04 19:12:28,303 - INFO - 8 words found. Now processing verse number 498 out of 2090907
+2025-09-04 19:12:28,315 - INFO - 0% complete
+2025-09-04 19:12:28,315 - INFO - 8 words found. Now processing verse number 499 out of 2090907
+2025-09-04 19:12:28,329 - INFO - 0% complete
+2025-09-04 19:12:28,329 - INFO - 8 words found. Now processing verse number 500 out of 2090907
+2025-09-04 19:12:28,344 - INFO - 0% complete
+2025-09-04 19:12:28,353 - INFO - 8 words found. Now processing verse number 501 out of 2090907
+2025-09-04 19:12:28,369 - INFO - 0% complete
+2025-09-04 19:12:28,369 - INFO - 8 words found. Now processing verse number 502 out of 2090907
+2025-09-04 19:12:28,384 - INFO - 0% complete
+2025-09-04 19:12:28,384 - INFO - 8 words found. Now processing verse number 503 out of 2090907
+2025-09-04 19:12:28,401 - INFO - 0% complete
+2025-09-04 19:12:28,401 - INFO - 8 words found. Now processing verse number 504 out of 2090907
+2025-09-04 19:12:28,419 - INFO - 0% complete
+2025-09-04 19:12:28,419 - INFO - 8 words found. Now processing verse number 505 out of 2090907
+2025-09-04 19:12:28,435 - INFO - 0% complete
+2025-09-04 19:12:28,435 - INFO - 8 words found. Now processing verse number 506 out of 2090907
+2025-09-04 19:12:28,452 - INFO - 0% complete
+2025-09-04 19:12:28,452 - INFO - 8 words found. Now processing verse number 507 out of 2090907
+2025-09-04 19:12:28,465 - INFO - 0% complete
+2025-09-04 19:12:28,470 - INFO - 8 words found. Now processing verse number 508 out of 2090907
+2025-09-04 19:12:28,481 - INFO - 0% complete
+2025-09-04 19:12:28,481 - INFO - 8 words found. Now processing verse number 509 out of 2090907
+2025-09-04 19:12:28,500 - INFO - 0% complete
+2025-09-04 19:12:28,500 - INFO - 8 words found. Now processing verse number 510 out of 2090907
+2025-09-04 19:12:28,514 - INFO - 0% complete
+2025-09-04 19:12:28,514 - INFO - 8 words found. Now processing verse number 511 out of 2090907
+2025-09-04 19:12:28,538 - INFO - 0% complete
+2025-09-04 19:12:28,538 - INFO - 8 words found. Now processing verse number 512 out of 2090907
+2025-09-04 19:12:28,573 - INFO - 0% complete
+2025-09-04 19:12:28,575 - INFO - 8 words found. Now processing verse number 513 out of 2090907
+2025-09-04 19:12:28,585 - INFO - 0% complete
+2025-09-04 19:12:28,585 - INFO - 8 words found. Now processing verse number 514 out of 2090907
+2025-09-04 19:12:28,614 - INFO - 0% complete
+2025-09-04 19:12:28,614 - INFO - 8 words found. Now processing verse number 515 out of 2090907
+2025-09-04 19:12:28,639 - INFO - 0% complete
+2025-09-04 19:12:28,639 - INFO - 8 words found. Now processing verse number 516 out of 2090907
+2025-09-04 19:12:28,647 - INFO - 0% complete
+2025-09-04 19:12:28,647 - INFO - 8 words found. Now processing verse number 517 out of 2090907
+2025-09-04 19:12:28,671 - INFO - 0% complete
+2025-09-04 19:12:28,671 - INFO - 8 words found. Now processing verse number 518 out of 2090907
+2025-09-04 19:12:28,747 - INFO - 0% complete
+2025-09-04 19:12:28,747 - INFO - 9 words found. Now processing verse number 519 out of 2090907
+2025-09-04 19:12:28,770 - INFO - 0% complete
+2025-09-04 19:12:28,770 - INFO - 9 words found. Now processing verse number 520 out of 2090907
+2025-09-04 19:12:28,787 - INFO - 0% complete
+2025-09-04 19:12:28,787 - INFO - 9 words found. Now processing verse number 521 out of 2090907
+2025-09-04 19:12:28,807 - INFO - 0% complete
+2025-09-04 19:12:28,812 - INFO - 9 words found. Now processing verse number 522 out of 2090907
+2025-09-04 19:12:28,841 - INFO - 0% complete
+2025-09-04 19:12:28,841 - INFO - 9 words found. Now processing verse number 523 out of 2090907
+2025-09-04 19:12:28,860 - INFO - 0% complete
+2025-09-04 19:12:28,860 - INFO - 9 words found. Now processing verse number 524 out of 2090907
+2025-09-04 19:12:28,889 - INFO - 0% complete
+2025-09-04 19:12:28,889 - INFO - 9 words found. Now processing verse number 525 out of 2090907
+2025-09-04 19:12:28,913 - INFO - 0% complete
+2025-09-04 19:12:28,913 - INFO - 9 words found. Now processing verse number 526 out of 2090907
+2025-09-04 19:12:28,933 - INFO - 0% complete
+2025-09-04 19:12:28,933 - INFO - 9 words found. Now processing verse number 527 out of 2090907
+2025-09-04 19:12:28,953 - INFO - 0% complete
+2025-09-04 19:12:28,953 - INFO - 9 words found. Now processing verse number 528 out of 2090907
+2025-09-04 19:12:28,961 - INFO - 0% complete
+2025-09-04 19:12:28,961 - INFO - 9 words found. Now processing verse number 529 out of 2090907
+2025-09-04 19:12:28,977 - INFO - 0% complete
+2025-09-04 19:12:28,977 - INFO - 9 words found. Now processing verse number 530 out of 2090907
+2025-09-04 19:12:28,994 - INFO - 0% complete
+2025-09-04 19:12:28,994 - INFO - 9 words found. Now processing verse number 531 out of 2090907
+2025-09-04 19:12:29,012 - INFO - 0% complete
+2025-09-04 19:12:29,012 - INFO - 9 words found. Now processing verse number 532 out of 2090907
+2025-09-04 19:12:29,026 - INFO - 0% complete
+2025-09-04 19:12:29,026 - INFO - 9 words found. Now processing verse number 533 out of 2090907
+2025-09-04 19:12:29,051 - INFO - 0% complete
+2025-09-04 19:12:29,051 - INFO - 9 words found. Now processing verse number 534 out of 2090907
+2025-09-04 19:12:29,068 - INFO - 0% complete
+2025-09-04 19:12:29,068 - INFO - 9 words found. Now processing verse number 535 out of 2090907
+2025-09-04 19:12:29,077 - INFO - 0% complete
+2025-09-04 19:12:29,077 - INFO - 9 words found. Now processing verse number 536 out of 2090907
+2025-09-04 19:12:29,086 - INFO - 0% complete
+2025-09-04 19:12:29,086 - INFO - 9 words found. Now processing verse number 537 out of 2090907
+2025-09-04 19:12:29,102 - INFO - 0% complete
+2025-09-04 19:12:29,102 - INFO - 9 words found. Now processing verse number 538 out of 2090907
+2025-09-04 19:12:29,118 - INFO - 0% complete
+2025-09-04 19:12:29,118 - INFO - 9 words found. Now processing verse number 539 out of 2090907
+2025-09-04 19:12:29,135 - INFO - 0% complete
+2025-09-04 19:12:29,135 - INFO - 9 words found. Now processing verse number 540 out of 2090907
+2025-09-04 19:12:29,148 - INFO - 0% complete
+2025-09-04 19:12:29,148 - INFO - 9 words found. Now processing verse number 541 out of 2090907
+2025-09-04 19:12:29,162 - INFO - 0% complete
+2025-09-04 19:12:29,162 - INFO - 9 words found. Now processing verse number 542 out of 2090907
+2025-09-04 19:12:29,178 - INFO - 0% complete
+2025-09-04 19:12:29,178 - INFO - 9 words found. Now processing verse number 543 out of 2090907
+2025-09-04 19:12:29,193 - INFO - 0% complete
+2025-09-04 19:12:29,193 - INFO - 9 words found. Now processing verse number 544 out of 2090907
+2025-09-04 19:12:29,217 - INFO - 0% complete
+2025-09-04 19:12:29,217 - INFO - 9 words found. Now processing verse number 545 out of 2090907
+2025-09-04 19:12:29,259 - INFO - 0% complete
+2025-09-04 19:12:29,259 - INFO - 9 words found. Now processing verse number 546 out of 2090907
+2025-09-04 19:12:29,279 - INFO - 0% complete
+2025-09-04 19:12:29,279 - INFO - 9 words found. Now processing verse number 547 out of 2090907
+2025-09-04 19:12:29,301 - INFO - 0% complete
+2025-09-04 19:12:29,301 - INFO - 9 words found. Now processing verse number 548 out of 2090907
+2025-09-04 19:12:29,312 - INFO - 0% complete
+2025-09-04 19:12:29,312 - INFO - 9 words found. Now processing verse number 549 out of 2090907
+2025-09-04 19:12:29,321 - INFO - 0% complete
+2025-09-04 19:12:29,321 - INFO - 9 words found. Now processing verse number 550 out of 2090907
+2025-09-04 19:12:29,337 - INFO - 0% complete
+2025-09-04 19:12:29,337 - INFO - 9 words found. Now processing verse number 551 out of 2090907
+2025-09-04 19:12:29,347 - INFO - 0% complete
+2025-09-04 19:12:29,347 - INFO - 9 words found. Now processing verse number 552 out of 2090907
+2025-09-04 19:12:29,362 - INFO - 0% complete
+2025-09-04 19:12:29,362 - INFO - 9 words found. Now processing verse number 553 out of 2090907
+2025-09-04 19:12:29,378 - INFO - 0% complete
+2025-09-04 19:12:29,379 - INFO - 9 words found. Now processing verse number 554 out of 2090907
+2025-09-04 19:12:29,387 - INFO - 0% complete
+2025-09-04 19:12:29,387 - INFO - 9 words found. Now processing verse number 555 out of 2090907
+2025-09-04 19:12:29,401 - INFO - 0% complete
+2025-09-04 19:12:29,401 - INFO - 9 words found. Now processing verse number 556 out of 2090907
+2025-09-04 19:12:29,411 - INFO - 0% complete
+2025-09-04 19:12:29,411 - INFO - 9 words found. Now processing verse number 557 out of 2090907
+2025-09-04 19:12:29,432 - INFO - 0% complete
+2025-09-04 19:12:29,432 - INFO - 9 words found. Now processing verse number 558 out of 2090907
+2025-09-04 19:12:29,448 - INFO - 0% complete
+2025-09-04 19:12:29,448 - INFO - 9 words found. Now processing verse number 559 out of 2090907
+2025-09-04 19:12:29,460 - INFO - 0% complete
+2025-09-04 19:12:29,460 - INFO - 9 words found. Now processing verse number 560 out of 2090907
+2025-09-04 19:12:29,478 - INFO - 0% complete
+2025-09-04 19:12:29,478 - INFO - 9 words found. Now processing verse number 561 out of 2090907
+2025-09-04 19:12:29,492 - INFO - 0% complete
+2025-09-04 19:12:29,492 - INFO - 9 words found. Now processing verse number 562 out of 2090907
+2025-09-04 19:12:29,509 - INFO - 0% complete
+2025-09-04 19:12:29,509 - INFO - 9 words found. Now processing verse number 563 out of 2090907
+2025-09-04 19:12:29,526 - INFO - 0% complete
+2025-09-04 19:12:29,526 - INFO - 9 words found. Now processing verse number 564 out of 2090907
+2025-09-04 19:12:29,534 - INFO - 0% complete
+2025-09-04 19:12:29,534 - INFO - 9 words found. Now processing verse number 565 out of 2090907
+2025-09-04 19:12:29,544 - INFO - 0% complete
+2025-09-04 19:12:29,544 - INFO - 9 words found. Now processing verse number 566 out of 2090907
+2025-09-04 19:12:29,558 - INFO - 0% complete
+2025-09-04 19:12:29,558 - INFO - 9 words found. Now processing verse number 567 out of 2090907
+2025-09-04 19:12:29,566 - INFO - 0% complete
+2025-09-04 19:12:29,566 - INFO - 9 words found. Now processing verse number 568 out of 2090907
+2025-09-04 19:12:29,583 - INFO - 0% complete
+2025-09-04 19:12:29,583 - INFO - 9 words found. Now processing verse number 569 out of 2090907
+2025-09-04 19:12:29,599 - INFO - 0% complete
+2025-09-04 19:12:29,599 - INFO - 9 words found. Now processing verse number 570 out of 2090907
+2025-09-04 19:12:29,607 - INFO - 0% complete
+2025-09-04 19:12:29,607 - INFO - 9 words found. Now processing verse number 571 out of 2090907
+2025-09-04 19:12:29,624 - INFO - 0% complete
+2025-09-04 19:12:29,624 - INFO - 9 words found. Now processing verse number 572 out of 2090907
+2025-09-04 19:12:29,632 - INFO - 0% complete
+2025-09-04 19:12:29,632 - INFO - 9 words found. Now processing verse number 573 out of 2090907
+2025-09-04 19:12:29,654 - INFO - 0% complete
+2025-09-04 19:12:29,654 - INFO - 9 words found. Now processing verse number 574 out of 2090907
+2025-09-04 19:12:29,664 - INFO - 0% complete
+2025-09-04 19:12:29,664 - INFO - 9 words found. Now processing verse number 575 out of 2090907
+2025-09-04 19:12:29,678 - INFO - 0% complete
+2025-09-04 19:12:29,678 - INFO - 9 words found. Now processing verse number 576 out of 2090907
+2025-09-04 19:12:29,705 - INFO - 0% complete
+2025-09-04 19:12:29,705 - INFO - 9 words found. Now processing verse number 577 out of 2090907
+2025-09-04 19:12:29,712 - INFO - 0% complete
+2025-09-04 19:12:29,712 - INFO - 9 words found. Now processing verse number 578 out of 2090907
+2025-09-04 19:12:29,729 - INFO - 0% complete
+2025-09-04 19:12:29,729 - INFO - 9 words found. Now processing verse number 579 out of 2090907
+2025-09-04 19:12:29,745 - INFO - 0% complete
+2025-09-04 19:12:29,745 - INFO - 9 words found. Now processing verse number 580 out of 2090907
+2025-09-04 19:12:29,762 - INFO - 0% complete
+2025-09-04 19:12:29,762 - INFO - 9 words found. Now processing verse number 581 out of 2090907
+2025-09-04 19:12:29,778 - INFO - 0% complete
+2025-09-04 19:12:29,778 - INFO - 9 words found. Now processing verse number 582 out of 2090907
+2025-09-04 19:12:29,795 - INFO - 0% complete
+2025-09-04 19:12:29,795 - INFO - 9 words found. Now processing verse number 583 out of 2090907
+2025-09-04 19:12:29,811 - INFO - 0% complete
+2025-09-04 19:12:29,811 - INFO - 9 words found. Now processing verse number 584 out of 2090907
+2025-09-04 19:12:29,828 - INFO - 0% complete
+2025-09-04 19:12:29,828 - INFO - 9 words found. Now processing verse number 585 out of 2090907
+2025-09-04 19:12:29,836 - INFO - 0% complete
+2025-09-04 19:12:29,836 - INFO - 9 words found. Now processing verse number 586 out of 2090907
+2025-09-04 19:12:29,853 - INFO - 0% complete
+2025-09-04 19:12:29,853 - INFO - 9 words found. Now processing verse number 587 out of 2090907
+2025-09-04 19:12:29,869 - INFO - 0% complete
+2025-09-04 19:12:29,869 - INFO - 9 words found. Now processing verse number 588 out of 2090907
+2025-09-04 19:12:29,894 - INFO - 0% complete
+2025-09-04 19:12:29,894 - INFO - 9 words found. Now processing verse number 589 out of 2090907
+2025-09-04 19:12:29,910 - INFO - 0% complete
+2025-09-04 19:12:29,910 - INFO - 9 words found. Now processing verse number 590 out of 2090907
+2025-09-04 19:12:29,918 - INFO - 0% complete
+2025-09-04 19:12:29,918 - INFO - 9 words found. Now processing verse number 591 out of 2090907
+2025-09-04 19:12:29,926 - INFO - 0% complete
+2025-09-04 19:12:29,926 - INFO - 9 words found. Now processing verse number 592 out of 2090907
+2025-09-04 19:12:29,943 - INFO - 0% complete
+2025-09-04 19:12:29,943 - INFO - 9 words found. Now processing verse number 593 out of 2090907
+2025-09-04 19:12:29,951 - INFO - 0% complete
+2025-09-04 19:12:29,951 - INFO - 9 words found. Now processing verse number 594 out of 2090907
+2025-09-04 19:12:29,963 - INFO - 0% complete
+2025-09-04 19:12:29,963 - INFO - 9 words found. Now processing verse number 595 out of 2090907
+2025-09-04 19:12:29,976 - INFO - 0% complete
+2025-09-04 19:12:29,976 - INFO - 9 words found. Now processing verse number 596 out of 2090907
+2025-09-04 19:12:29,992 - INFO - 0% complete
+2025-09-04 19:12:29,992 - INFO - 9 words found. Now processing verse number 597 out of 2090907
+2025-09-04 19:12:30,001 - INFO - 0% complete
+2025-09-04 19:12:30,001 - INFO - 9 words found. Now processing verse number 598 out of 2090907
+2025-09-04 19:12:30,009 - INFO - 0% complete
+2025-09-04 19:12:30,009 - INFO - 9 words found. Now processing verse number 599 out of 2090907
+2025-09-04 19:12:30,026 - INFO - 0% complete
+2025-09-04 19:12:30,026 - INFO - 9 words found. Now processing verse number 600 out of 2090907
+2025-09-04 19:12:30,042 - INFO - 0% complete
+2025-09-04 19:12:30,042 - INFO - 9 words found. Now processing verse number 601 out of 2090907
+2025-09-04 19:12:30,051 - INFO - 0% complete
+2025-09-04 19:12:30,051 - INFO - 9 words found. Now processing verse number 602 out of 2090907
+2025-09-04 19:12:30,067 - INFO - 0% complete
+2025-09-04 19:12:30,067 - INFO - 9 words found. Now processing verse number 603 out of 2090907
+2025-09-04 19:12:30,076 - INFO - 0% complete
+2025-09-04 19:12:30,076 - INFO - 9 words found. Now processing verse number 604 out of 2090907
+2025-09-04 19:12:30,132 - INFO - 0% complete
+2025-09-04 19:12:30,132 - INFO - 9 words found. Now processing verse number 605 out of 2090907
+2025-09-04 19:12:30,148 - INFO - 0% complete
+2025-09-04 19:12:30,148 - INFO - 9 words found. Now processing verse number 606 out of 2090907
+2025-09-04 19:12:30,165 - INFO - 0% complete
+2025-09-04 19:12:30,165 - INFO - 9 words found. Now processing verse number 607 out of 2090907
+2025-09-04 19:12:30,173 - INFO - 0% complete
+2025-09-04 19:12:30,173 - INFO - 9 words found. Now processing verse number 608 out of 2090907
+2025-09-04 19:12:30,190 - INFO - 0% complete
+2025-09-04 19:12:30,198 - INFO - 9 words found. Now processing verse number 609 out of 2090907
+2025-09-04 19:12:30,208 - INFO - 0% complete
+2025-09-04 19:12:30,208 - INFO - 9 words found. Now processing verse number 610 out of 2090907
+2025-09-04 19:12:30,230 - INFO - 0% complete
+2025-09-04 19:12:30,230 - INFO - 9 words found. Now processing verse number 611 out of 2090907
+2025-09-04 19:12:30,247 - INFO - 0% complete
+2025-09-04 19:12:30,247 - INFO - 9 words found. Now processing verse number 612 out of 2090907
+2025-09-04 19:12:30,263 - INFO - 0% complete
+2025-09-04 19:12:30,263 - INFO - 9 words found. Now processing verse number 613 out of 2090907
+2025-09-04 19:12:30,279 - INFO - 0% complete
+2025-09-04 19:12:30,279 - INFO - 9 words found. Now processing verse number 614 out of 2090907
+2025-09-04 19:12:30,296 - INFO - 0% complete
+2025-09-04 19:12:30,296 - INFO - 9 words found. Now processing verse number 615 out of 2090907
+2025-09-04 19:12:30,328 - INFO - 0% complete
+2025-09-04 19:12:30,328 - INFO - 9 words found. Now processing verse number 616 out of 2090907
+2025-09-04 19:12:30,344 - INFO - 0% complete
+2025-09-04 19:12:30,344 - INFO - 9 words found. Now processing verse number 617 out of 2090907
+2025-09-04 19:12:30,352 - INFO - 0% complete
+2025-09-04 19:12:30,352 - INFO - 9 words found. Now processing verse number 618 out of 2090907
+2025-09-04 19:12:30,368 - INFO - 0% complete
+2025-09-04 19:12:30,368 - INFO - 9 words found. Now processing verse number 619 out of 2090907
+2025-09-04 19:12:30,393 - INFO - 0% complete
+2025-09-04 19:12:30,393 - INFO - 9 words found. Now processing verse number 620 out of 2090907
+2025-09-04 19:12:30,410 - INFO - 0% complete
+2025-09-04 19:12:30,410 - INFO - 9 words found. Now processing verse number 621 out of 2090907
+2025-09-04 19:12:30,426 - INFO - 0% complete
+2025-09-04 19:12:30,426 - INFO - 9 words found. Now processing verse number 622 out of 2090907
+2025-09-04 19:12:30,443 - INFO - 0% complete
+2025-09-04 19:12:30,443 - INFO - 9 words found. Now processing verse number 623 out of 2090907
+2025-09-04 19:12:30,459 - INFO - 0% complete
+2025-09-04 19:12:30,459 - INFO - 9 words found. Now processing verse number 624 out of 2090907
+2025-09-04 19:12:30,475 - INFO - 0% complete
+2025-09-04 19:12:30,475 - INFO - 9 words found. Now processing verse number 625 out of 2090907
+2025-09-04 19:12:30,502 - INFO - 0% complete
+2025-09-04 19:12:30,504 - INFO - 9 words found. Now processing verse number 626 out of 2090907
+2025-09-04 19:12:30,516 - INFO - 0% complete
+2025-09-04 19:12:30,516 - INFO - 9 words found. Now processing verse number 627 out of 2090907
+2025-09-04 19:12:30,534 - INFO - 0% complete
+2025-09-04 19:12:30,534 - INFO - 9 words found. Now processing verse number 628 out of 2090907
+2025-09-04 19:12:30,549 - INFO - 0% complete
+2025-09-04 19:12:30,549 - INFO - 9 words found. Now processing verse number 629 out of 2090907
+2025-09-04 19:12:30,565 - INFO - 0% complete
+2025-09-04 19:12:30,565 - INFO - 9 words found. Now processing verse number 630 out of 2090907
+2025-09-04 19:12:30,582 - INFO - 0% complete
+2025-09-04 19:12:30,582 - INFO - 9 words found. Now processing verse number 631 out of 2090907
+2025-09-04 19:12:30,602 - INFO - 0% complete
+2025-09-04 19:12:30,602 - INFO - 9 words found. Now processing verse number 632 out of 2090907
+2025-09-04 19:12:30,623 - INFO - 0% complete
+2025-09-04 19:12:30,623 - INFO - 9 words found. Now processing verse number 633 out of 2090907
+2025-09-04 19:12:30,640 - INFO - 0% complete
+2025-09-04 19:12:30,640 - INFO - 9 words found. Now processing verse number 634 out of 2090907
+2025-09-04 19:12:30,664 - INFO - 0% complete
+2025-09-04 19:12:30,664 - INFO - 9 words found. Now processing verse number 635 out of 2090907
+2025-09-04 19:12:30,680 - INFO - 0% complete
+2025-09-04 19:12:30,680 - INFO - 9 words found. Now processing verse number 636 out of 2090907
+2025-09-04 19:12:30,737 - INFO - 0% complete
+2025-09-04 19:12:30,737 - INFO - 10 words found. Now processing verse number 637 out of 2090907
+2025-09-04 19:12:30,754 - INFO - 0% complete
+2025-09-04 19:12:30,754 - INFO - 10 words found. Now processing verse number 638 out of 2090907
+2025-09-04 19:12:30,779 - INFO - 0% complete
+2025-09-04 19:12:30,779 - INFO - 10 words found. Now processing verse number 639 out of 2090907
+2025-09-04 19:12:30,804 - INFO - 0% complete
+2025-09-04 19:12:30,804 - INFO - 10 words found. Now processing verse number 640 out of 2090907
+2025-09-04 19:12:30,829 - INFO - 0% complete
+2025-09-04 19:12:30,829 - INFO - 10 words found. Now processing verse number 641 out of 2090907
+2025-09-04 19:12:30,854 - INFO - 0% complete
+2025-09-04 19:12:30,855 - INFO - 10 words found. Now processing verse number 642 out of 2090907
+2025-09-04 19:12:30,875 - INFO - 0% complete
+2025-09-04 19:12:30,875 - INFO - 10 words found. Now processing verse number 643 out of 2090907
+2025-09-04 19:12:30,895 - INFO - 0% complete
+2025-09-04 19:12:30,895 - INFO - 10 words found. Now processing verse number 644 out of 2090907
+2025-09-04 19:12:30,964 - INFO - 0% complete
+2025-09-04 19:12:30,964 - INFO - 10 words found. Now processing verse number 645 out of 2090907
+2025-09-04 19:12:30,978 - INFO - 0% complete
+2025-09-04 19:12:30,978 - INFO - 10 words found. Now processing verse number 646 out of 2090907
+2025-09-04 19:12:31,003 - INFO - 0% complete
+2025-09-04 19:12:31,003 - INFO - 10 words found. Now processing verse number 647 out of 2090907
+2025-09-04 19:12:31,013 - INFO - 0% complete
+2025-09-04 19:12:31,013 - INFO - 10 words found. Now processing verse number 648 out of 2090907
+2025-09-04 19:12:31,027 - INFO - 0% complete
+2025-09-04 19:12:31,027 - INFO - 10 words found. Now processing verse number 649 out of 2090907
+2025-09-04 19:12:31,035 - INFO - 0% complete
+2025-09-04 19:12:31,035 - INFO - 10 words found. Now processing verse number 650 out of 2090907
+2025-09-04 19:12:31,052 - INFO - 0% complete
+2025-09-04 19:12:31,052 - INFO - 10 words found. Now processing verse number 651 out of 2090907
+2025-09-04 19:12:31,063 - INFO - 0% complete
+2025-09-04 19:12:31,063 - INFO - 10 words found. Now processing verse number 652 out of 2090907
+2025-09-04 19:12:31,077 - INFO - 0% complete
+2025-09-04 19:12:31,077 - INFO - 10 words found. Now processing verse number 653 out of 2090907
+2025-09-04 19:12:31,093 - INFO - 0% complete
+2025-09-04 19:12:31,093 - INFO - 10 words found. Now processing verse number 654 out of 2090907
+2025-09-04 19:12:31,103 - INFO - 0% complete
+2025-09-04 19:12:31,103 - INFO - 10 words found. Now processing verse number 655 out of 2090907
+2025-09-04 19:12:31,118 - INFO - 0% complete
+2025-09-04 19:12:31,118 - INFO - 10 words found. Now processing verse number 656 out of 2090907
+2025-09-04 19:12:31,134 - INFO - 0% complete
+2025-09-04 19:12:31,134 - INFO - 10 words found. Now processing verse number 657 out of 2090907
+2025-09-04 19:12:31,142 - INFO - 0% complete
+2025-09-04 19:12:31,142 - INFO - 10 words found. Now processing verse number 658 out of 2090907
+2025-09-04 19:12:31,158 - INFO - 0% complete
+2025-09-04 19:12:31,158 - INFO - 10 words found. Now processing verse number 659 out of 2090907
+2025-09-04 19:12:31,166 - INFO - 0% complete
+2025-09-04 19:12:31,166 - INFO - 10 words found. Now processing verse number 660 out of 2090907
+2025-09-04 19:12:31,183 - INFO - 0% complete
+2025-09-04 19:12:31,183 - INFO - 10 words found. Now processing verse number 661 out of 2090907
+2025-09-04 19:12:31,193 - INFO - 0% complete
+2025-09-04 19:12:31,193 - INFO - 10 words found. Now processing verse number 662 out of 2090907
+2025-09-04 19:12:31,203 - INFO - 0% complete
+2025-09-04 19:12:31,203 - INFO - 10 words found. Now processing verse number 663 out of 2090907
+2025-09-04 19:12:31,216 - INFO - 0% complete
+2025-09-04 19:12:31,216 - INFO - 10 words found. Now processing verse number 664 out of 2090907
+2025-09-04 19:12:31,241 - INFO - 0% complete
+2025-09-04 19:12:31,241 - INFO - 10 words found. Now processing verse number 665 out of 2090907
+2025-09-04 19:12:31,250 - INFO - 0% complete
+2025-09-04 19:12:31,250 - INFO - 10 words found. Now processing verse number 666 out of 2090907
+2025-09-04 19:12:31,276 - INFO - 0% complete
+2025-09-04 19:12:31,276 - INFO - 10 words found. Now processing verse number 667 out of 2090907
+2025-09-04 19:12:31,292 - INFO - 0% complete
+2025-09-04 19:12:31,292 - INFO - 10 words found. Now processing verse number 668 out of 2090907
+2025-09-04 19:12:31,303 - INFO - 0% complete
+2025-09-04 19:12:31,303 - INFO - 10 words found. Now processing verse number 669 out of 2090907
+2025-09-04 19:12:31,325 - INFO - 0% complete
+2025-09-04 19:12:31,325 - INFO - 10 words found. Now processing verse number 670 out of 2090907
+2025-09-04 19:12:31,342 - INFO - 0% complete
+2025-09-04 19:12:31,342 - INFO - 10 words found. Now processing verse number 671 out of 2090907
+2025-09-04 19:12:31,351 - INFO - 0% complete
+2025-09-04 19:12:31,351 - INFO - 10 words found. Now processing verse number 672 out of 2090907
+2025-09-04 19:12:31,367 - INFO - 0% complete
+2025-09-04 19:12:31,367 - INFO - 10 words found. Now processing verse number 673 out of 2090907
+2025-09-04 19:12:31,383 - INFO - 0% complete
+2025-09-04 19:12:31,383 - INFO - 10 words found. Now processing verse number 674 out of 2090907
+2025-09-04 19:12:31,394 - INFO - 0% complete
+2025-09-04 19:12:31,394 - INFO - 10 words found. Now processing verse number 675 out of 2090907
+2025-09-04 19:12:31,408 - INFO - 0% complete
+2025-09-04 19:12:31,408 - INFO - 10 words found. Now processing verse number 676 out of 2090907
+2025-09-04 19:12:31,417 - INFO - 0% complete
+2025-09-04 19:12:31,417 - INFO - 10 words found. Now processing verse number 677 out of 2090907
+2025-09-04 19:12:31,431 - INFO - 0% complete
+2025-09-04 19:12:31,431 - INFO - 10 words found. Now processing verse number 678 out of 2090907
+2025-09-04 19:12:31,441 - INFO - 0% complete
+2025-09-04 19:12:31,441 - INFO - 10 words found. Now processing verse number 679 out of 2090907
+2025-09-04 19:12:31,450 - INFO - 0% complete
+2025-09-04 19:12:31,450 - INFO - 10 words found. Now processing verse number 680 out of 2090907
+2025-09-04 19:12:31,466 - INFO - 0% complete
+2025-09-04 19:12:31,466 - INFO - 10 words found. Now processing verse number 681 out of 2090907
+2025-09-04 19:12:31,483 - INFO - 0% complete
+2025-09-04 19:12:31,483 - INFO - 10 words found. Now processing verse number 682 out of 2090907
+2025-09-04 19:12:31,500 - INFO - 0% complete
+2025-09-04 19:12:31,500 - INFO - 10 words found. Now processing verse number 683 out of 2090907
+2025-09-04 19:12:31,512 - INFO - 0% complete
+2025-09-04 19:12:31,512 - INFO - 10 words found. Now processing verse number 684 out of 2090907
+2025-09-04 19:12:31,524 - INFO - 0% complete
+2025-09-04 19:12:31,524 - INFO - 10 words found. Now processing verse number 685 out of 2090907
+2025-09-04 19:12:31,542 - INFO - 0% complete
+2025-09-04 19:12:31,542 - INFO - 10 words found. Now processing verse number 686 out of 2090907
+2025-09-04 19:12:31,584 - INFO - 0% complete
+2025-09-04 19:12:31,584 - INFO - 10 words found. Now processing verse number 687 out of 2090907
+2025-09-04 19:12:31,597 - INFO - 0% complete
+2025-09-04 19:12:31,597 - INFO - 10 words found. Now processing verse number 688 out of 2090907
+2025-09-04 19:12:31,615 - INFO - 0% complete
+2025-09-04 19:12:31,615 - INFO - 10 words found. Now processing verse number 689 out of 2090907
+2025-09-04 19:12:31,631 - INFO - 0% complete
+2025-09-04 19:12:31,631 - INFO - 10 words found. Now processing verse number 690 out of 2090907
+2025-09-04 19:12:31,646 - INFO - 0% complete
+2025-09-04 19:12:31,646 - INFO - 10 words found. Now processing verse number 691 out of 2090907
+2025-09-04 19:12:31,663 - INFO - 0% complete
+2025-09-04 19:12:31,663 - INFO - 10 words found. Now processing verse number 692 out of 2090907
+2025-09-04 19:12:31,675 - INFO - 0% complete
+2025-09-04 19:12:31,675 - INFO - 10 words found. Now processing verse number 693 out of 2090907
+2025-09-04 19:12:31,687 - INFO - 0% complete
+2025-09-04 19:12:31,687 - INFO - 10 words found. Now processing verse number 694 out of 2090907
+2025-09-04 19:12:31,697 - INFO - 0% complete
+2025-09-04 19:12:31,697 - INFO - 10 words found. Now processing verse number 695 out of 2090907
+2025-09-04 19:12:31,712 - INFO - 0% complete
+2025-09-04 19:12:31,712 - INFO - 10 words found. Now processing verse number 696 out of 2090907
+2025-09-04 19:12:31,737 - INFO - 0% complete
+2025-09-04 19:12:31,737 - INFO - 10 words found. Now processing verse number 697 out of 2090907
+2025-09-04 19:12:31,759 - INFO - 0% complete
+2025-09-04 19:12:31,759 - INFO - 10 words found. Now processing verse number 698 out of 2090907
+2025-09-04 19:12:31,769 - INFO - 0% complete
+2025-09-04 19:12:31,769 - INFO - 10 words found. Now processing verse number 699 out of 2090907
+2025-09-04 19:12:31,781 - INFO - 0% complete
+2025-09-04 19:12:31,781 - INFO - 10 words found. Now processing verse number 700 out of 2090907
+2025-09-04 19:12:31,794 - INFO - 0% complete
+2025-09-04 19:12:31,794 - INFO - 10 words found. Now processing verse number 701 out of 2090907
+2025-09-04 19:12:31,803 - INFO - 0% complete
+2025-09-04 19:12:31,803 - INFO - 10 words found. Now processing verse number 702 out of 2090907
+2025-09-04 19:12:31,813 - INFO - 0% complete
+2025-09-04 19:12:31,813 - INFO - 10 words found. Now processing verse number 703 out of 2090907
+2025-09-04 19:12:31,827 - INFO - 0% complete
+2025-09-04 19:12:31,827 - INFO - 10 words found. Now processing verse number 704 out of 2090907
+2025-09-04 19:12:31,835 - INFO - 0% complete
+2025-09-04 19:12:31,835 - INFO - 10 words found. Now processing verse number 705 out of 2090907
+2025-09-04 19:12:31,843 - INFO - 0% complete
+2025-09-04 19:12:31,843 - INFO - 10 words found. Now processing verse number 706 out of 2090907
+2025-09-04 19:12:31,856 - INFO - 0% complete
+2025-09-04 19:12:31,856 - INFO - 10 words found. Now processing verse number 707 out of 2090907
+2025-09-04 19:12:31,864 - INFO - 0% complete
+2025-09-04 19:12:31,864 - INFO - 10 words found. Now processing verse number 708 out of 2090907
+2025-09-04 19:12:31,911 - INFO - 0% complete
+2025-09-04 19:12:31,913 - INFO - 10 words found. Now processing verse number 709 out of 2090907
+2025-09-04 19:12:31,931 - INFO - 0% complete
+2025-09-04 19:12:31,931 - INFO - 10 words found. Now processing verse number 710 out of 2090907
+2025-09-04 19:12:31,937 - INFO - 0% complete
+2025-09-04 19:12:31,937 - INFO - 10 words found. Now processing verse number 711 out of 2090907
+2025-09-04 19:12:32,006 - INFO - 0% complete
+2025-09-04 19:12:32,006 - INFO - 11 words found. Now processing verse number 712 out of 2090907
+2025-09-04 19:12:32,020 - INFO - 0% complete
+2025-09-04 19:12:32,026 - INFO - 11 words found. Now processing verse number 713 out of 2090907
+2025-09-04 19:12:32,105 - INFO - 0% complete
+2025-09-04 19:12:32,105 - INFO - 13 words found. Now processing verse number 714 out of 2090907
+2025-09-04 19:12:32,112 - INFO - 0% complete
+2025-09-04 19:12:32,112 - INFO - 13 words found. Now processing verse number 715 out of 2090907
+2025-09-04 19:12:32,134 - INFO - 0% complete
+2025-09-04 19:12:32,134 - INFO - 13 words found. Now processing verse number 716 out of 2090907
+2025-09-04 19:12:32,145 - INFO - 0% complete
+2025-09-04 19:12:32,145 - INFO - 13 words found. Now processing verse number 717 out of 2090907
+2025-09-04 19:12:32,162 - INFO - 0% complete
+2025-09-04 19:12:32,162 - INFO - 13 words found. Now processing verse number 718 out of 2090907
+2025-09-04 19:12:32,170 - INFO - 0% complete
+2025-09-04 19:12:32,170 - INFO - 13 words found. Now processing verse number 719 out of 2090907
+2025-09-04 19:12:32,195 - INFO - 0% complete
+2025-09-04 19:12:32,195 - INFO - 13 words found. Now processing verse number 720 out of 2090907
+2025-09-04 19:12:32,204 - INFO - 0% complete
+2025-09-04 19:12:32,204 - INFO - 13 words found. Now processing verse number 721 out of 2090907
+2025-09-04 19:12:32,228 - INFO - 0% complete
+2025-09-04 19:12:32,228 - INFO - 13 words found. Now processing verse number 722 out of 2090907
+2025-09-04 19:12:32,244 - INFO - 0% complete
+2025-09-04 19:12:32,244 - INFO - 13 words found. Now processing verse number 723 out of 2090907
+2025-09-04 19:12:32,268 - INFO - 0% complete
+2025-09-04 19:12:32,268 - INFO - 13 words found. Now processing verse number 724 out of 2090907
+2025-09-04 19:12:32,292 - INFO - 0% complete
+2025-09-04 19:12:32,292 - INFO - 13 words found. Now processing verse number 725 out of 2090907
+2025-09-04 19:12:32,318 - INFO - 0% complete
+2025-09-04 19:12:32,318 - INFO - 13 words found. Now processing verse number 726 out of 2090907
+2025-09-04 19:12:32,334 - INFO - 0% complete
+2025-09-04 19:12:32,334 - INFO - 13 words found. Now processing verse number 727 out of 2090907
+2025-09-04 19:12:32,343 - INFO - 0% complete
+2025-09-04 19:12:32,343 - INFO - 13 words found. Now processing verse number 728 out of 2090907
+2025-09-04 19:12:32,358 - INFO - 0% complete
+2025-09-04 19:12:32,358 - INFO - 13 words found. Now processing verse number 729 out of 2090907
+2025-09-04 19:12:32,367 - INFO - 0% complete
+2025-09-04 19:12:32,367 - INFO - 13 words found. Now processing verse number 730 out of 2090907
+2025-09-04 19:12:32,382 - INFO - 0% complete
+2025-09-04 19:12:32,382 - INFO - 13 words found. Now processing verse number 731 out of 2090907
+2025-09-04 19:12:32,406 - INFO - 0% complete
+2025-09-04 19:12:32,406 - INFO - 13 words found. Now processing verse number 732 out of 2090907
+2025-09-04 19:12:32,423 - INFO - 0% complete
+2025-09-04 19:12:32,423 - INFO - 13 words found. Now processing verse number 733 out of 2090907
+2025-09-04 19:12:32,431 - INFO - 0% complete
+2025-09-04 19:12:32,431 - INFO - 13 words found. Now processing verse number 734 out of 2090907
+2025-09-04 19:12:32,439 - INFO - 0% complete
+2025-09-04 19:12:32,439 - INFO - 13 words found. Now processing verse number 735 out of 2090907
+2025-09-04 19:12:32,456 - INFO - 0% complete
+2025-09-04 19:12:32,456 - INFO - 13 words found. Now processing verse number 736 out of 2090907
+2025-09-04 19:12:32,473 - INFO - 0% complete
+2025-09-04 19:12:32,473 - INFO - 13 words found. Now processing verse number 737 out of 2090907
+2025-09-04 19:12:32,481 - INFO - 0% complete
+2025-09-04 19:12:32,481 - INFO - 13 words found. Now processing verse number 738 out of 2090907
+2025-09-04 19:12:32,489 - INFO - 0% complete
+2025-09-04 19:12:32,489 - INFO - 13 words found. Now processing verse number 739 out of 2090907
+2025-09-04 19:12:32,506 - INFO - 0% complete
+2025-09-04 19:12:32,506 - INFO - 13 words found. Now processing verse number 740 out of 2090907
+2025-09-04 19:12:32,514 - INFO - 0% complete
+2025-09-04 19:12:32,514 - INFO - 13 words found. Now processing verse number 741 out of 2090907
+2025-09-04 19:12:32,523 - INFO - 0% complete
+2025-09-04 19:12:32,531 - INFO - 13 words found. Now processing verse number 742 out of 2090907
+2025-09-04 19:12:32,539 - INFO - 0% complete
+2025-09-04 19:12:32,539 - INFO - 13 words found. Now processing verse number 743 out of 2090907
+2025-09-04 19:12:32,548 - INFO - 0% complete
+2025-09-04 19:12:32,548 - INFO - 13 words found. Now processing verse number 744 out of 2090907
+2025-09-04 19:12:32,555 - INFO - 0% complete
+2025-09-04 19:12:32,555 - INFO - 13 words found. Now processing verse number 745 out of 2090907
+2025-09-04 19:12:32,572 - INFO - 0% complete
+2025-09-04 19:12:32,572 - INFO - 13 words found. Now processing verse number 746 out of 2090907
+2025-09-04 19:12:32,585 - INFO - 0% complete
+2025-09-04 19:12:32,585 - INFO - 13 words found. Now processing verse number 747 out of 2090907
+2025-09-04 19:12:32,596 - INFO - 0% complete
+2025-09-04 19:12:32,596 - INFO - 13 words found. Now processing verse number 748 out of 2090907
+2025-09-04 19:12:32,606 - INFO - 0% complete
+2025-09-04 19:12:32,606 - INFO - 13 words found. Now processing verse number 749 out of 2090907
+2025-09-04 19:12:32,621 - INFO - 0% complete
+2025-09-04 19:12:32,621 - INFO - 13 words found. Now processing verse number 750 out of 2090907
+2025-09-04 19:12:32,629 - INFO - 0% complete
+2025-09-04 19:12:32,638 - INFO - 13 words found. Now processing verse number 751 out of 2090907
+2025-09-04 19:12:32,646 - INFO - 0% complete
+2025-09-04 19:12:32,646 - INFO - 13 words found. Now processing verse number 752 out of 2090907
+2025-09-04 19:12:32,663 - INFO - 0% complete
+2025-09-04 19:12:32,665 - INFO - 13 words found. Now processing verse number 753 out of 2090907
+2025-09-04 19:12:32,680 - INFO - 0% complete
+2025-09-04 19:12:32,680 - INFO - 13 words found. Now processing verse number 754 out of 2090907
+2025-09-04 19:12:32,705 - INFO - 0% complete
+2025-09-04 19:12:32,705 - INFO - 13 words found. Now processing verse number 755 out of 2090907
+2025-09-04 19:12:32,723 - INFO - 0% complete
+2025-09-04 19:12:32,723 - INFO - 13 words found. Now processing verse number 756 out of 2090907
+2025-09-04 19:12:32,736 - INFO - 0% complete
+2025-09-04 19:12:32,744 - INFO - 13 words found. Now processing verse number 757 out of 2090907
+2025-09-04 19:12:32,752 - INFO - 0% complete
+2025-09-04 19:12:32,752 - INFO - 13 words found. Now processing verse number 758 out of 2090907
+2025-09-04 19:12:32,768 - INFO - 0% complete
+2025-09-04 19:12:32,768 - INFO - 13 words found. Now processing verse number 759 out of 2090907
+2025-09-04 19:12:32,780 - INFO - 0% complete
+2025-09-04 19:12:32,780 - INFO - 13 words found. Now processing verse number 760 out of 2090907
+2025-09-04 19:12:32,793 - INFO - 0% complete
+2025-09-04 19:12:32,793 - INFO - 13 words found. Now processing verse number 761 out of 2090907
+2025-09-04 19:12:32,809 - INFO - 0% complete
+2025-09-04 19:12:32,809 - INFO - 13 words found. Now processing verse number 762 out of 2090907
+2025-09-04 19:12:32,833 - INFO - 0% complete
+2025-09-04 19:12:32,833 - INFO - 13 words found. Now processing verse number 763 out of 2090907
+2025-09-04 19:12:32,859 - INFO - 0% complete
+2025-09-04 19:12:32,859 - INFO - 13 words found. Now processing verse number 764 out of 2090907
+2025-09-04 19:12:32,875 - INFO - 0% complete
+2025-09-04 19:12:32,875 - INFO - 13 words found. Now processing verse number 765 out of 2090907
+2025-09-04 19:12:32,883 - INFO - 0% complete
+2025-09-04 19:12:32,883 - INFO - 13 words found. Now processing verse number 766 out of 2090907
+2025-09-04 19:12:32,902 - INFO - 0% complete
+2025-09-04 19:12:32,902 - INFO - 13 words found. Now processing verse number 767 out of 2090907
+2025-09-04 19:12:32,918 - INFO - 0% complete
+2025-09-04 19:12:32,918 - INFO - 13 words found. Now processing verse number 768 out of 2090907
+2025-09-04 19:12:32,924 - INFO - 0% complete
+2025-09-04 19:12:32,924 - INFO - 13 words found. Now processing verse number 769 out of 2090907
+2025-09-04 19:12:32,948 - INFO - 0% complete
+2025-09-04 19:12:32,948 - INFO - 13 words found. Now processing verse number 770 out of 2090907
+2025-09-04 19:12:32,968 - INFO - 0% complete
+2025-09-04 19:12:32,968 - INFO - 13 words found. Now processing verse number 771 out of 2090907
+2025-09-04 19:12:32,989 - INFO - 0% complete
+2025-09-04 19:12:32,989 - INFO - 13 words found. Now processing verse number 772 out of 2090907
+2025-09-04 19:13:05,245 - INFO - Starting up...
+2025-09-04 19:13:05,245 - INFO - Starting to look for love...
+2025-09-04 19:13:06,011 - INFO - NumExpr defaulting to 8 threads.
+2025-09-04 19:13:20,747 - INFO - Checking if Arabic poetry dataset exists...
+2025-09-04 19:13:21,484 - INFO - Arabic poetry dataset not found.
+2025-09-04 19:13:23,533 - INFO - Downloading AraPoems_Dataset.csv...

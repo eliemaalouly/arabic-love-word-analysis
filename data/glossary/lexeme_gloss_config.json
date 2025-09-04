@@ -1,0 +1,276 @@
+{
+    "hawa": {
+        "label": "هوى",
+        "label_en": "hawa",
+        "lemmas": [
+            "هوى",
+            "هوي"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "affection",
+            "aspire",
+            "aspired",
+            "inclination",
+            "like",
+            "love",
+            "penchant",
+            "preference"
+        ]
+    },
+    "wudd": {
+        "label": "ود",
+        "label_en": "wudd",
+        "lemmas": [
+            "ود",
+            "مودة",
+            "ودود",
+            "وِداد"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "friendship",
+            "affection",
+            "love",
+            "friendly"
+        ]
+    },
+    "hubb": {
+        "label": "حب",
+        "label_en": "hubb",
+        "lemmas": [
+            "حب",
+            "احب",
+            "محبة"
+        ],
+        "prefixes": [
+            "محب",
+            "محبوب",
+            "حبيب"
+        ],
+        "gloss_include": [
+            "love",
+            "affection",
+            "beloved",
+            "dear",
+            "desirable",
+            "desiring",
+            "Habeeb",
+            "habib",
+            "like",
+            "love",
+            "loving",
+            "want"
+        ]
+    },
+    "shaghaf": {
+        "label": "شغف",
+        "label_en": "shaghaf",
+        "lemmas": [
+            "شغف",
+            "انشغف"
+        ],
+        "prefixes": [
+            "مشغوف",
+            "شغوف"
+        ],
+        "gloss_include": [
+            "infatuated",
+            "enamored",
+            "passionate",
+            "passion",
+            "infatuation",
+            "fond of",
+            "fascinated",
+            "be infatuated",
+            "fall in love",
+            "infatuate"
+        ]
+    },
+    "sababa": {
+        "label": "صبابة",
+        "label_en": "sababa",
+        "lemmas": [
+            "صبابة",
+            "صب"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "passionate love",
+            "love passionately"
+        ]
+    },
+    "ishq": {
+        "label": "عشق",
+        "label_en": "ishq",
+        "lemmas": [
+            "عشق",
+            "تعشق"
+        ],
+        "prefixes": [
+            "عاشق",
+            "معشوق",
+            "عشيق"
+        ],
+        "gloss_include": [
+            "love",
+            "lover",
+            "fond of",
+            "fondness",
+            "lovers",
+            "couple",
+            "be fond of",
+            "be in love with"
+        ]
+    },
+    "wala'": {
+        "label": "ولع",
+        "label_en": "wala'",
+        "lemmas": [
+            "ولع",
+            "اولع",
+            "مولع",
+            "تولع",
+            "ولوع"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "passionate",
+            "passion",
+            "enamored",
+            "desire",
+            "be enamored",
+            "fall in love"
+        ]
+    },
+    "gharam": {
+        "label": "غرام",
+        "label_en": "gharam",
+        "lemmas": [
+            "غرام",
+            "اغرم",
+            "مغرم"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "infatuation",
+            "infatuated",
+            "enamored",
+            "be infatuated",
+            "fall in love"
+        ]
+    },
+    "huyam": {
+        "label": "هيام",
+        "label_en": "huyam",
+        "lemmas": [
+            "هيام",
+            "هيم",
+            "هام",
+            "استهيم",
+            "استهام"
+        ],
+        "prefixes": [
+            "هائم",
+            "هيمان"
+        ],
+        "gloss_include": [
+            "be in love",
+            "mad with love",
+            "passion",
+            "infatuate",
+            "enchant",
+            "infatuated"
+        ]
+    },
+    "taym": {
+        "label": "تيم",
+        "label_en": "taym",
+        "lemmas": [
+            "تيم",
+            "تام"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "infatuate",
+            "enslave",
+            "be infatuated",
+            "be enslaved"
+        ]
+    },
+    "walah": {
+        "label": "وله",
+        "label_en": "walah",
+        "lemmas": [
+            "وله",
+            "اوله",
+            "توله"
+        ],
+        "prefixes": [
+            "ولهان",
+            "واله"
+        ],
+        "gloss_include": [
+            "bewilderment",
+            "passionate love",
+            "bewildered",
+            "passionately in love",
+            "make insane",
+            "become insane",
+            "be driven insane",
+            "infatuation",
+            "deeply afflicted"
+        ]
+    },
+    "jawa": {
+        "label": "جوى",
+        "label_en": "jawa",
+        "lemmas": [
+            "جوى",
+            "اجتوى"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "passion",
+            "feel intensely"
+        ]
+    },
+    "fitna": {
+        "label": "فتنة",
+        "label_en": "fitna",
+        "lemmas": [
+            "فتنة",
+            "فتن",
+            "افتتن"
+        ],
+        "prefixes": [
+            "مفتون"
+        ],
+        "gloss_include": [
+            "fascinated",
+            "charmed",
+            "possessed",
+            "entice",
+            "charm",
+            "be infatuated",
+            "attract"
+        ]
+    },
+    "tawq": {
+        "label": "توق",
+        "label_en": "tawq",
+        "lemmas": [
+            "توق",
+            "تاق",
+            "تواق"
+        ],
+        "prefixes": [],
+        "gloss_include": [
+            "longing",
+            "yearning",
+            "desire",
+            "yearn",
+            "wish"
+        ]
+    }
+}
